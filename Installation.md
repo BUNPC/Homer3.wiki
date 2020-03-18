@@ -26,7 +26,7 @@ Installing and running Homer3 if you have Matlab:
 
 Open Matlab and in the command window, change the current folder to the Homer3 root folder that you downloaded. In the command window, type
 
-   \>> setpaths
+* \>> setpaths
 
 This will set all the required matlab search paths for Homer3. Note: this step should be done every time a new Matlab session is started. 
 
@@ -34,9 +34,9 @@ At this point you should be ready to start Homer3 from the Matlab command window
 
 To run:
 
-a) Type Homer3 in the command window
+* Type Homer3 in the command window
 
-b) Navigate to a subject folder and select to open it. 
+* Navigate to a subject folder and select to open it. 
 
-c) Homer3 will ask you to choose a processing options config file. If you do not have one to select, click the CANCEL button and a default config file will be generated for you. 
+* Homer3 will ask you to choose a processing options config file. If you do not have one to select, click the CANCEL button and a default config file will be generated for you. 
 
