@@ -1,0 +1,1 @@
+To download go to https://github.com/BUNPC/Homer3 and click the green "Clone or download" button on right. Then click "Download ZIP" right below the green button. Once you have downloaded the zip file, unzip it.
