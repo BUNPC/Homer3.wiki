@@ -5,7 +5,7 @@ Installing and running Homer3 if you do NOT have Matlab:
 
 * Download and install [Homer3 and MATLAB Runtime for Windows](https://github.com/BUNPC/Homer3/wiki/Download)
 * In File Browser (or Windows Explorer in older Windows versions) navigate to the homer3 root folder you have just downloaded and unzipped. 
-* Go into the Install folder and find and unzip the file homer3_install_win.zip. Please make sure that the unzipped folder is called homer3_install?. If this folder already existed because of an older version, then you must rename that folder before unzipping this new install file.
+* Go into the Install folder and find and unzip the file homer3_install_win.zip. Please make sure that the unzipped folder is called homer3_install? If this folder already existed because of an older version, then you must rename that folder before unzipping this new install file.
 * Go into the newly created homer3_install folder and double click on the file setup.bat. This should start the installation process. When it finishes you should see a Homer3 icon on your Desktop.
 * You can now execute Homer3 by double clicking the Homer3 icon on the desktop.
 
