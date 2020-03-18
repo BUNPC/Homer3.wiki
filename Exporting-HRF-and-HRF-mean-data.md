@@ -13,12 +13,14 @@ To export the HRF of a specific processing element follow these steps:
 2. File menu --> Export --> HRF.  
 
 <img src="images/ExportData/FileMenuExportHRF.png" width="600">
-
+<br></br>
+<br></br>
 
 3. The ExportDataGUI dialog will appear. By default, Data Type dropdown menu will be set to 'HRF'. Leave it as is (unless you want to export HRF mean instead). Select which processing elements you want to export in the Processing Element Selection Panel: Current Proc Element Only or Current Proc Element And All Under It. 
 
 <img src="images/ExportData/ExportDataGUI_HRF.png" width="600">
-
+<br></br>
+<br></br>
 
 4. Click the SUBMIT button. 
 
@@ -34,11 +36,14 @@ To export the HRF of a specific processing element follow these steps:
 1. File menu --> Export --> HRF.  
 
 <img src="images/ExportData/FileMenuExportHRFMean.png" width="600">
-
+<br></br>
+<br></br>
 
 2. The ExportDataGUI dialog will appear. Data Type dropdown menu will be set to 'Subjects HRF mean'. Leave it as is unless you want to export HRF instead.
 
 <img src="images/ExportData/ExportDataGUI_HRFMean.png" width="600">
+<br></br>
+<br></br>
 
 
 3. Select HRF time range in the Time Range Selection Panel. The time range is relative to the stimulus onsets but should also be within the range of the HRF time range (tHRF) used in processing stream use to produce it. 
