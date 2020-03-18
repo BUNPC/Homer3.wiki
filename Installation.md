@@ -35,6 +35,8 @@ At this point you should be ready to start Homer3 from the Matlab command window
 To run:
 
 a) Type Homer3 in the command window
+
 b) Navigate to a subject folder and select to open it. 
+
 c) Homer3 will ask you to choose a processing options config file. If you do not have one to select, click the CANCEL button and a default config file will be generated for you. 
 
