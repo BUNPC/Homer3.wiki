@@ -10,13 +10,15 @@ To export the HRF of a specific processing element follow these steps:
 
 1. Select a current processing element you wish to export, as shown in the [Selecting Current Processing page](https://github.com/BUNPC/Homer3/wiki/Selecting-Current-Processing). 
 
-2. File menu --> Export --> HRF.  The ExportDataGUI dialog will appear. By default, Data Type dropdown menu will be set to 'HRF'. Leave it as is (unless you want to export HRF mean instead). Select which processing elements you want to export in the Processing Element Selection Panel: Current Proc Element Only or Current Proc Element And All Under It. 
+2. File menu --> Export --> HRF.  
 
-<img src="images/ExportData/FileMenuExportHRF.png" width="600">
+          <img src="images/ExportData/FileMenuExportHRF.png" width="600">
 
-<img src="images/ExportData/ExportDataGUI_HRF.png" width="600">
+3. The ExportDataGUI dialog will appear. By default, Data Type dropdown menu will be set to 'HRF'. Leave it as is (unless you want to export HRF mean instead). Select which processing elements you want to export in the Processing Element Selection Panel: Current Proc Element Only or Current Proc Element And All Under It. 
 
-3. Click the SUBMIT button. 
+          <img src="images/ExportData/ExportDataGUI_HRF.png" width="600">
+
+4. Click the SUBMIT button. 
 
 Once the exporting is completed a separate .txt file will be generated for every processing element that the user chose. 
 
@@ -27,17 +29,17 @@ Unlike exporting HRF, exporting mean HRF applies to all subjects in the currentl
 
 To export the HRF of a specific processing element follow these steps:
 
-1. File menu --> Export --> HRF.  The ExportDataGUI dialog will appear. Data Type dropdown menu will be set to 'Subjects HRF mean'. Leave it as is unless you want to export HRF instead.
+1. File menu --> Export --> HRF.  
 
-<img src="images/ExportData/FileMenuExportHRFMean.png" width="600">
+          <img src="images/ExportData/FileMenuExportHRFMean.png" width="600">
 
+2. The ExportDataGUI dialog will appear. Data Type dropdown menu will be set to 'Subjects HRF mean'. Leave it as is unless you want to export HRF instead.
 
-<img src="images/ExportData/ExportDataGUI_HRFMean.png" width="600">
+          <img src="images/ExportData/ExportDataGUI_HRFMean.png" width="600">
 
+3. Select HRF time range in the Time Range Selection Panel. The time range is relative to the stimulus onsets but should also be within the range of the HRF time range (tHRF) used in processing stream use to produce it. 
 
-2. Select HRF time range in the Time Range Selection Panel. The time range is relative to the stimulus onsets but should also be within the range of the HRF time range (tHRF) used in processing stream use to produce it. 
-
-3. Click the SUBMIT button. 
+4. Click the SUBMIT button. 
 
 Once the exporting is completed a separate .txt file will be generated for every subject in a group. 
 
