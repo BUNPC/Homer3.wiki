@@ -33,7 +33,7 @@ Once the exporting is completed a separate .txt file will be generated for every
 
 ## Exporting Mean HRF:
 
-Unlike exporting HRF, exporting mean HRF applies to all subjects in the currently selected group (versus the selected processing element). The mean HRF export, calculates the mean HRF for every subject X every channel X every condition in a group, and produces a file for every subject in a group. 
+Unlike exporting HRF, exporting mean HRF applies to all subjects in the currently selected group (versus the selected processing element). The mean HRF export, calculates the mean HRF for every subject X every channel X every condition in a group, and produces a single file containing the mean HRFs for all condition and channels of every subject in a group. 
 
 To export the HRF of a specific processing element follow these steps:
 
