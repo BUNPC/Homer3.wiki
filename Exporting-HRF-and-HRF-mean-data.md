@@ -33,11 +33,13 @@ Once the exporting is completed a separate .txt file will be generated for every
 
 ## Exporting Mean HRF:
 
-Unlike exporting HRF, exporting mean HRF applies to all subjects in the currently selected group (versus the selected processing element). The mean HRF export, calculates the mean HRF for every subject X every channel X every condition in a group, and produces a single file containing the mean HRFs for all condition and channels of every subject in a group. 
+Exporting mean HRF applies only the currently selected group (versus any selected processing element). The mean HRF export, calculates the mean HRF for every subject X every channel X every condition in a group, and produces a single file containing the mean HRFs for all condition and channels of every subject in the currently selected group. 
 
-To export the HRF of a specific processing element follow these steps:
+To export the mean HRF of a specific processing element follow these steps:
 
-1. File menu --> Export --> HRF.  
+1. Select the current group you wish to export, as shown in the [Selecting Current Processing page](https://github.com/BUNPC/Homer3/wiki/Selecting-Current-Processing). 
+
+2. File menu --> Export --> HRF.  
 
 <br></br>
 <br></br>
@@ -45,7 +47,7 @@ To export the HRF of a specific processing element follow these steps:
 <br></br>
 <br></br>
 
-2. The ExportDataGUI dialog will appear. Data Type dropdown menu will be set to 'Subjects HRF mean'. Leave it as is unless you want to export HRF instead.
+3. The ExportDataGUI dialog will appear. Data Type dropdown menu will be set to 'Subjects HRF mean'. Leave it as is unless you want to export HRF instead.
 
 <br></br>
 <br></br>
@@ -54,10 +56,10 @@ To export the HRF of a specific processing element follow these steps:
 <br></br>
 
 
-3. Select HRF time range in the Time Range Selection Panel. The time range is relative to the stimulus onsets but should also be within the range of the HRF time range (tHRF) used in processing stream use to produce it. 
+4. Select HRF time range in the Time Range Selection Panel. The time range is relative to the stimulus onsets but should also be within the range of the HRF time range (tHRF) used in processing stream use to produce it. 
 
-4. Click the SUBMIT button. 
+5. Click the SUBMIT button. 
 
-Once the exporting is completed a separate .txt file will be generated for every subject in a group. 
+Once the exporting is completed a single file will be produced, containing the mean HRFs for all condition and channels of every subject in the currently selected group.
 
 
