@@ -14,7 +14,7 @@ Click the OK button, and a default config file will be generated for you.
 
 ## Checking the current processing stream
 You can check the current processing stream and edit the parameters options in the processing stream by using the ProcStreamOptionsGUI. Please follow these steps:   
-1. To open the ProcStreamOptionsGUI, click the button **Edit Options** in Homer3 GUI.  
+1. To open the ProcStreamOptionsGUI, click the button **Edit Options** in Homer3 GUI.
 
 <br></br>
 <br></br>
@@ -33,7 +33,6 @@ You can check the current processing stream and edit the parameters options in t
 The default provides a simple processing stream as an example consisting of four functions: hmrR_Intensity2OD, hmrR_BandpassFilt, hmrR_OD2Conc_new, and hmrR_BlockAvg. Each function is divided into rows by gray lines and typically contains function name, parameters associated with the function, and edit boxes where the parameter values can be modified. Furthermore, placing the cursor over the function name will bring up a brief introduction to the function.  
 
 3. Type in the edit boxes to modify the function parameters or leave them as default values. Click the **EXIT** button to close the dialog, and you will return to the Homer3 GUI.  
-
 
 <br></br>
 <br></br>
@@ -96,14 +95,14 @@ If you have specific data processing needs that vary from the default configurat
 <img src="images/SelectProc/10_clear all stream.png" width="600">
 <br></br>
 <br></br>
- 
-   The dialog would look like this, with no entries in the Current Processing Stream window.  
+
+The dialog would look like this, with no entries in the Current Processing Stream window.  
 
 <br></br>
 <br></br>
 <img src="images/SelectProc/11_blank stream window.png" width="600">
 <br></br>
-<br></br> 
+<br></br>
  
 4. Here is an example of creating a simple processing stream with four functions:  
 a) **hmrR_Intensity2OD**: convert raw data to optical density;  
@@ -117,13 +116,13 @@ To create this processing stream, select each of the four functions above from t
 <br></br>
 <img src="images/SelectProc/12_adding functions.png" width="600">
 <br></br>
-<br></br> 
+<br></br>
 
 <br></br>
 <br></br>
 <img src="images/SelectProc/13_processing stream example.png" width="600">
 <br></br>
-<br></br> 
+<br></br>
  
 5. The order of these functions can be changed by selecting a function in the Processing Stream Window and clicking the **Up** or **Down** button to move the function one space up or down.  
 
@@ -131,7 +130,7 @@ To create this processing stream, select each of the four functions above from t
 <br></br>
 <img src="images/SelectProc/14_up or down functions.png" width="600">
 <br></br>
-<br></br> 
+<br></br>
  
 6. Similarly, you can also move to **Subject** or **Group** in the Registry Functions window and create the processing stream for the subject- or group-level analysis by adding functions.  
 
@@ -139,13 +138,13 @@ To create this processing stream, select each of the four functions above from t
 <br></br>
 <img src="images/SelectProc/15_functions for subj.png" width="600">
 <br></br>
-<br></br> 
+<br></br>
 
 <br></br>
 <br></br>
 <img src="images/SelectProc/16_functions for group.png" width="600">
 <br></br>
-<br></br> 
+<br></br>
  
 7. When you complete the desired processing stream, click the **Save** button to save this stream to a config file (.cfg format).  
 
@@ -153,13 +152,13 @@ To create this processing stream, select each of the four functions above from t
 <br></br>
 <img src="images/SelectProc/17_save config file.png" width="600">
 <br></br>
-<br></br> 
+<br></br>
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/18_give name to config file.png" width="400">
+<img src="images/SelectProc/18_give name to config file.png" width="600">
 <br></br>
-<br></br> 
+<br></br>
 
 8. To load or change a processing stream that you already have into the ProcStreamEditGUI, click the **Load** button and choose the processing stream config file. It will appear in the Current Processing Stream Window. Then you can add, delete, or move functions in the loaded processing stream as described above.  
 
@@ -167,13 +166,13 @@ To create this processing stream, select each of the four functions above from t
 <br></br>
 <img src="images/SelectProc/19_load config file.png" width="600">
 <br></br>
-<br></br> 
+<br></br>
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/20_select a config file.png" width="400">
+<img src="images/SelectProc/20_select a config file.png" width="600">
 <br></br>
-<br></br> 
+<br></br>
 
 9. After that, you can exit from the ProcStreamEditGUI by clicking the **Exit** button, move to the Homer3 GUI, and open the ProcStreamOptionsGUI to modify parameters of each function usage by clicking the Edit Options button as described in the Section ‘**Checking the current processing stream**.’
 
@@ -181,9 +180,4 @@ To create this processing stream, select each of the four functions above from t
 <br></br>
 <img src="images/SelectProc/21_exit procstream gui.png" width="600">
 <br></br>
-<br></br> 
-
-
-
-
-
+<br></br>
