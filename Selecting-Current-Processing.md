@@ -34,14 +34,16 @@ The default provides a simple processing stream as an example consisting of four
 
 3. Type in the edit boxes to modify the function parameters or leave them as default values. Click the **EXIT** button to close the dialog, and you will return to the Homer3 GUI.  
 
+
 <br></br>
 <br></br>
-<img src="images/SelectProc/04_parameters dialog.png" width="300">
+<img src="images/SelectProc/04_parameters dialog.png" width="600">
 <br></br>
 <br></br>
 
 4. Note that prior to opening the ProcStreamOptionsGUI, please first select the element that you want to check.  
    * If you wish to check the processing stream for a run (snirf file), select the run in the data tree hierarchy from the Current Processing Element window or select the **Run** button from the Processing Level window. Then the ProcStreamOptionsGUI dialog will look like below.  
+
 <br></br>
 <br></br>
 <img src="images/SelectProc/05_edit options for run.png" width="600">
@@ -49,6 +51,7 @@ The default provides a simple processing stream as an example consisting of four
 <br></br>
 
    * If you select a subject in the data tree hierarchy or select the **Subj** button in the Processing Level window, the ProcStreamOptionsGUI dialog showing the processing stream for the subject level will appear as shown below.  
+
 <br></br>
 <br></br>
 <img src="images/SelectProc/06_edit options for subj.png" width="600">
@@ -56,11 +59,12 @@ The default provides a simple processing stream as an example consisting of four
 <br></br>
 
    * The ProcStreamOptionsGUI dialog showing the processing stream for the group level will appear if you select the group in the data tree hierarchy or select the **Group** button in the Processing Level window.  
+
 <br></br>
 <br></br>
 <img src="images/SelectProc/07_edit options for group.png" width="600">
 <br></br>
-<br></br> 
+<br></br>
 
 ## Editing the processing stream
 If you have specific data processing needs that vary from the default configuration, the current processing stream can be edited or a custom processing stream can be created from the ProcStreamEditGUI. Please follow these steps:  
@@ -70,7 +74,7 @@ If you have specific data processing needs that vary from the default configurat
 <br></br>
 <img src="images/SelectProc/08_open processing gui.png" width="600">
 <br></br>
-<br></br> 
+<br></br>
 
 2. The ProcStreamEditGUI dialog will appear. The GUI mainly includes four sections: Registry Functions window, Usage Options window, Current Processing Stream window, and Help window, as seen below.  
 
@@ -78,7 +82,7 @@ If you have specific data processing needs that vary from the default configurat
 <br></br>
 <img src="images/SelectProc/09_proc stream edit gui window.png" width="600">
 <br></br>
-<br></br> 
+<br></br>
  
 * **Registry Functions window** provides a list of functions that are commonly used in fNIRS data analysis. 
 * **Usage Options window** provides possible usages for several functions (only hmrR_BlockAvg and hmrR_PCAFilter at present). For example, you can select to use the BlockAvg function on the optical density data or the concentration data by clicking the corresponding option in the Usage Options window.
@@ -91,7 +95,7 @@ If you have specific data processing needs that vary from the default configurat
 <br></br>
 <img src="images/SelectProc/10_clear all stream.png" width="600">
 <br></br>
-<br></br> 
+<br></br>
  
    The dialog would look like this, with no entries in the Current Processing Stream window.  
 
