@@ -1,0 +1,73 @@
+# Homer GUI
+## Main Features of GUI
+
+1. [Probe window](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Probe_window)  
+2. [Making channel data invisible](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Making_channel_data_invisible)  
+3. [File window](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#File_window)  
+4. [Data Window and Plot Panel](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Data_Window_and_Plot_Panel)  
+5. [Processing options for group HRF: Group Average Panel](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Processing_options_for_group_HRF:_Group_Average_Panel)  
+6. [Zoom, Pan, Etc. Panel](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Zoom.2C_Pan.2C_Etc._Panel)  
+7. [Stimuli GUI](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Stimuli_GUI)  
+8. [Plot Probe GUI](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Plot_Probe_GUI)
+
+## Getting Started
+
+1. [Loading a data set into Homer2_UI](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Getting_Started#Loading_a_data_set_into_Homer2_UI)  
+2. [Choosing a processing stream configuration file](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Getting_Started#Choosing_a_processing_stream_configuration_file)
+3. [Loading a new dataset in an existing Homer2_UI session](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Getting_Started#Loading_a_new_data_set_in_an_existing_Homer2_UI_session)
+4. [Viewing data before processing](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Getting_Started#Viewing_data_before_processing)
+5. [Resetting changes to dataset](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Getting_Started#Undoing_.28resetting.29_changes_to_data_set)
+
+## Configuring data prior to processing
+
+1. [Zooming, panning data displayed in Data Window](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Homer_GUI:Configuring_data_prior_to_processing#Zooming.2C_panning_data_displayed_in_Data_Window)
+2. [Manually excluding data](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Configuring_data_prior_to_processing#Manually_excluding_data)
+3. [Excluding stimulus marks](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Configuring_data_prior_to_processing#Excluding_stimulus_marks)
+4. [Adding, Deleting and Editing stim marks](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Homer_GUI:Configuring_data_prior_to_processing#Adding.2C_Deleting_and_Editing_stim_marks)  
+   4.1 [Deleting and modifying existing stimulus marks](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Homer_GUI:Configuring_data_prior_to_processing#Deleting_and_modifying_existing_stimulus_marks)  
+   4.2 [Adding new stimulus marks](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Homer_GUI:Configuring_data_prior_to_processing#Adding_new_stimulus_marks)  
+   4.3 [Saving changes in the stimGUI](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Homer_GUI:Configuring_data_prior_to_processing#Saving_changes_in_the_stimGUI)  
+   4.4 [User Data Table](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Homer_GUI:Configuring_data_prior_to_processing#User_Data_Table)  
+5. [Manually pruning noisy or otherwise bad channels](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Homer_GUI:Configuring_data_prior_to_processing#Manually_pruning_noisy_or_otherwise_bad_channels)
+6. [Additional parameters saved to .nirs files](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Homer_GUI:Configuring_data_prior_to_processing#Additional_parameters_saved_to_.nirs_files)
+7. [Setting processing stream parameters](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Homer_GUI:Configuring_data_prior_to_processing#Setting_processing_stream_parameters)
+
+## Viewing Processed and Unprocessed Data
+1. [Raw Data](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Raw_Data)
+2. [Optical Density](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Optical_Density)
+3. [Hemoglobin Concentration](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Hemoglobin_Concentration)
+4. [Hemodynamic response function](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Hemodynamic_response_function_.28HRF.29)
+5. [Viewing HRF standard error](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Viewing_HRF_standard_error)
+6. [Displaying HRF for the whole probe: Plot Probe](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Displaying_HRF_for_the_whole_probe:_Plot_Probe)
+7. [Example: stepping through all data types](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Example:_stepping_through_all_data_types)
+8. [Plot Probe](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Plot.C2.A0_Probe)  
+   8.1 [Scaling data](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Scaling_data)  
+   8.2 [Viewing time markers and amplitude](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Viewing_time_markers_and_amplitude)   
+   8.3 [Viewing pruned channel data](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Viewing_pruned_channel_data)
+9. [Determining and localizing activation](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Determining_and_localizing_activation)
+10. [Example](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Examples)
+11. [Creating your own processing stream](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Creating_your_own_processing_stream_.28for_advanced_users.29)  
+   11.1 [Building a processing stream](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Building_a_processing_stream)  
+   11.2 [Loading and editing a processing stream](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Loading_and_editing_a_processing_stream)
+
+## Menu Items
+1. [File Menu](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#File_Menu)  
+   1.1 [Change Directory](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Change_Directory)  
+   1.2 [Reset File](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Reset_File)  
+   1.3 [Auto-save Plot Figs To File](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Auto-save_Plot_Figs_To_File)  
+   1.4 [Export HRF](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Export_HRF)  
+   1.5 [Export Mean Results](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Export_Mean_Results)  
+   1.6 [Load Process Options](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Load_Process_Options_.28.2A.cfg.29)  
+   1.7 [Save Process Options](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Save_Process_Options_.28.2A.cfg.29)  
+   1.8 [Export Processing Script](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Export_Processing_Script_.28.2A.m.29)  
+   1.9 [Load Group Results](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Load_Group_Results)  
+   1.10 [Save Group Results](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Save_Group_Results)  
+   1.11 [Remove Group Results](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Remove_Group_Results)  
+   1.12 [Exit](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Exit)
+2. [Tools Menu](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Tools_Menu)  
+   2.1 [Stim GUI](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#StimGUI)  
+   2.2 [Process Stream GUI](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Process_Stream_GUI)
+3. [View Menu](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#View_Menu)  
+   3.1 [Copy Current Plot](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Copy_Current_Plot)  
+   3.2 [Plot Power Spectrum](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#Plot_Power_Spectrum)  
+   3.3 [View HRF Std Error](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Menu_Items#View_HRF_Std_Error)
