@@ -1,14 +1,13 @@
-# Homer GUI
+# Homer2 GUI
 ## Main Features of GUI
 
 1. [Probe window](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Probe_window)  
 2. [Making channel data invisible](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Making_channel_data_invisible)  
 3. [File window](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#File_window)  
 4. [Data Window and Plot Panel](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Data_Window_and_Plot_Panel)  
-5. [Processing options for group HRF: Group Average Panel](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Processing_options_for_group_HRF:_Group_Average_Panel)  
-6. [Zoom, Pan, Etc. Panel](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Zoom.2C_Pan.2C_Etc._Panel)  
-7. [Stimuli GUI](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Stimuli_GUI)  
-8. [Plot Probe GUI](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Plot_Probe_GUI)
+5. [Zoom, Pan, Etc. Panel](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Zoom.2C_Pan.2C_Etc._Panel)  
+6. [Stimuli GUI](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Stimuli_GUI)  
+7. [Plot Probe GUI](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Plot_Probe_GUI)
 
 ## Getting Started
 
