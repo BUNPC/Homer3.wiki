@@ -1,4 +1,4 @@
-# Homer2 GUI
+
 ## Main Features of GUI
 
 1. [Probe window](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Probe_window)  
