@@ -25,8 +25,7 @@ Typically the four GUIs StimEditGUI, PlotProbeGUI, ProcStreamEditGUI, and ProcSt
 But any one of the 5 GUIs can be run separately and all do essentially the same thing at start up; load the data files in a group folder and the list of user function into the two main data structures, DataTree and FuncRegistry. They then display and/or edit these two data structures in various ways depending on the purpose of the particular GUI. 
 
 Here are links to detailed manuals:
-1. [Download](https://github.com/BUNPC/Homer3/wiki/Download)
-2. [Installation](https://github.com/BUNPC/Homer3/wiki/Installation)
-3. [Selecting Current Processing](https://github.com/BUNPC/Homer3/wiki/Selecting-Current-Processing)
-4. [Running Processing Stream](https://github.com/BUNPC/Homer3/wiki/Running-Processing-Stream)
-5. [Exporting HRF and HRF mean data](https://github.com/BUNPC/Homer3/wiki/Exporting-HRF-and-HRF-mean-data)
+1. [Download and Installation](https://github.com/BUNPC/Homer3/wiki/Download-and-Installation)
+2. [Selecting Current Processing](https://github.com/BUNPC/Homer3/wiki/Selecting-Current-Processing)
+3. [Running Processing Stream](https://github.com/BUNPC/Homer3/wiki/Running-Processing-Stream)
+4. [Exporting HRF and HRF mean data](https://github.com/BUNPC/Homer3/wiki/Exporting-HRF-and-HRF-mean-data)
