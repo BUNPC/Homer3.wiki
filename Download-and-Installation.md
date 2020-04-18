@@ -1,6 +1,16 @@
-Installing and running Homer3 if you do NOT have Matlab:
---------------------------------------------------------
+# Download
+To download go to [Homer3 home page](https://github.com/BUNPC/Homer3) and click the green "Clone or download" button on right. Then click "Download ZIP" right below the green button. Once you have downloaded the zip file, unzip it. 
 
+In addition to this if you do NOT have Matlab installed on your computer you will want to be able to run the executable that is included in the project. To do this follow this additional step:
+
+### Windows:
+Download and install the 64-bit MATLAB Runtime R2017b (9.3) for Windows from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html). 
+
+### Mac:
+Download and install the 64-bit MATLAB Runtime R2017b (9.3) for Mac from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html)  
+
+# Installation
+## Installing and running Homer3 if you do NOT have Matlab:
 ### Windows:
 
 * Download and install [Homer3 and MATLAB Runtime for Windows](https://github.com/BUNPC/Homer3/wiki/Download)
@@ -8,7 +18,6 @@ Installing and running Homer3 if you do NOT have Matlab:
 * Go into the Install folder and find and unzip the file homer3_install_win.zip. Please make sure that the unzipped folder is called homer3_install? If this folder already existed because of an older version, then you must rename that folder before unzipping this new install file.
 * Go into the newly created homer3_install folder and double click on the file setup.bat. This should start the installation process. When it finishes you should see a Homer3 icon on your Desktop.
 * You can now execute Homer3 by double clicking the Homer3 icon on the desktop.
-
 
 ### Mac:
 
@@ -21,8 +30,7 @@ Installing and running Homer3 if you do NOT have Matlab:
 For either Mac or Windows Homer3 it will open by default in the sample subject folder that came with the installation. You will be asked to choose a processing options config file. Select the only one available, test_process.cfg. Once selected Homer3 should open the test.snirf data file. You are now ready to use Homer3 to work with this data. 
 
 
-Installing and running Homer3 if you have Matlab:
--------------------------------------------------
+## Installing and running Homer3 if you have Matlab:
 
 Open Matlab and in the command window, change the current folder to the Homer3 root folder that you downloaded. In the command window, type
 
