@@ -1,7 +1,7 @@
 
 ## Main Features of GUI
 
-1. [Probe window](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Probe_window)  
+1. [Probe window (Homer2)](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Probe_window)  
 2. [Making channel data invisible](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Making_channel_data_invisible)  
 3. [File window](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#File_window)  
 4. [Data Window and Plot Panel](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Data_Window_and_Plot_Panel)  
