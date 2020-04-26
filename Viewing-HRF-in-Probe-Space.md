@@ -15,7 +15,7 @@ In the PlotProbeGUI, the HRFs of all channels are displayed in probe space. The 
 You can also scale the data, view time markers and amplitude, display pruned channel data, and copy the figure by using the Control Panel.
 <br></br>
 <br></br>
-<img src="images/GUI/ControlPanel.png" width="800">
+<img src="images/GUI/ControlPanel.png" width="1000">
 <br></br>
 <br></br>
 * To scale the HRF figures, click the + or – to adjust the range of X and Y axes OR directly enter the scale value in the right edit box.
