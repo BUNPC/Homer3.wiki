@@ -12,14 +12,14 @@
 
 ### Homer Input Files (Homer3)
 
-1. [NIRS data file format]()  
-2. [SNIRF data file format]()
-3. [Directory structure and data file organization]()
+1. [NIRS data file format](https://github.com/BUNPC/Homer3/wiki/NIRS-data-file-format)  
+2. [SNIRF data file format](https://github.com/BUNPC/Homer3/wiki/SNIRF-data-file-format)
+3. [Directory structure and data file organization](https://github.com/BUNPC/Homer3/wiki/Directory-structure-and-data-file-organization)
 
 ### Format for .nirs file (Homer3)
-1. [Converting Hitachi files to .nirs files]()  
-2. [Converting NIRx files to .nirs files]()  
-3. [Converting Shimadzu files to .nirs files]()  
-4. [Converting Artinis files to .nirs files]()  
-5. [Adding auxiliary measurements in the .nirs files]()
-6. [Converting .nirs files to .snif files]()
+1. [Converting Hitachi files to .nirs files](https://github.com/BUNPC/Homer3/wiki/Converting-Hitachi-files-to-.nirs-files)  
+2. [Converting NIRx files to .nirs files](https://github.com/BUNPC/Homer3/wiki/Converting-NIRx-files-to-.nirs-files)  
+3. [Converting Shimadzu files to .nirs files](https://github.com/BUNPC/Homer3/wiki/Converting-Shimadzu-files-to-.nirs-files)  
+4. [Converting Artinis files to .nirs files](https://github.com/BUNPC/Homer3/wiki/Converting-Artinis-files-to-.nirs-files)  
+5. [Adding auxiliary measurements in the .nirs files](https://github.com/BUNPC/Homer3/wiki/Adding-auxiliary-measurements-in-the-.nirs-files)
+6. [Converting .nirs files to .snirf files](https://github.com/BUNPC/Homer3/wiki/Converting-.nirs-files-to-.snirf-files)
