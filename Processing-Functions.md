@@ -1,3 +1,6 @@
+### Main Functions (Homer3)
+### Statistic Functions (Homer3)
+
 ### Main Functions (Homer2)
 
 1. [hmrIntensityNormalized](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Functions#hmrIntensityNormalized)  
@@ -17,32 +20,4 @@
 15. [hmrOD2Conc](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Functions#hmrOD2Conc)  
 16. [hmrConc2OD](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Functions#hmrConc2OD)  
 17. [hmrBlockAvg](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Functions#hmrBlockAvg)  
-18. [hmrDeconvHRF_DriftSS](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Functions#hmrDeconvHRF_DriftSS)  
-
-
-### Main Functions (Homer3)
-
-1. [hmrR_BandpassFilt](https://github.com/BUNPC/Homer3/wiki/hmrR_BandpassFilt)  
-2. [hmrR_BlockAvg](https://github.com/BUNPC/Homer3/wiki/hmrR_BlockAvg)  
-3. [hmrR_GLM](https://github.com/BUNPC/Homer3/wiki/hmrR_GLM)  
-4. [hmrR_Intensity2OD](https://github.com/BUNPC/Homer3/wiki/hmrR_Intensity2OD)  
-5. [hmrR_MotionArtifact](https://github.com/BUNPC/Homer3/wiki/hmrR_MotionArtifact)  
-6. [hmrR_MotionArtifactByChannel](https://github.com/BUNPC/Homer3/wiki/hmrR_MotionArtifactByChannel)  
-7. [hmrR_MotionCorrectCbsi](https://github.com/BUNPC/Homer3/wiki/hmrR_MotionCorrectCbsi)  
-8. [hmrR_MotionCorrectPCA](https://github.com/BUNPC/Homer3/wiki/hmrR_MotionCorrectPCA)  
-9. [hmrR_MotionCorrectPCArecurse](https://github.com/BUNPC/Homer3/wiki/hmrR_MotionCorrectPCArecurse)  
-10. [hmrR_MotionCorrectRLOESS](https://github.com/BUNPC/Homer3/wiki/hmrR_MotionCorrectRLOESS)  
-11. [hmrR_MotionCorrectSpline](https://github.com/BUNPC/Homer3/wiki/hmrR_MotionCorrectSpline)  
-12. [hmrR_MotionCorrectSplineSG](https://github.com/BUNPC/Homer3/wiki/hmrR_MotionCorrectSplineSG)  
-13. [hmrR_MotionCorrectWavelet](https://github.com/BUNPC/Homer3/wiki/hmrR_MotionCorrectWavelet)  
-14. [hmrR_OD2Conc](https://github.com/BUNPC/Homer3/wiki/hmrR_OD2Conc)  
-15. [hmrR_PCAFilter](https://github.com/BUNPC/Homer3/wiki/hmrR_PCAFilter)  
-16. [hmrR_PruneChannels](https://github.com/BUNPC/Homer3/wiki/hmrR_PruneChannels)  
-17. [hmrR_StimRejection](https://github.com/BUNPC/Homer3/wiki/hmrR_StimRejection)  
-
-### Statistic Functions (Homer3)
-1. [hmrS_CalcPvalue](https://github.com/BUNPC/Homer3/wiki/hmrS_CalcPvalue)  
-2. [hmrS_RunAvg](https://github.com/BUNPC/Homer3/wiki/hmrS_RunAvg)  
-3. [hmrS_RunAvgStd](https://github.com/BUNPC/Homer3/wiki/hmrS_RunAvgStd)  
-4. [hmrG_SubjAvg](https://github.com/BUNPC/Homer3/wiki/hmrG_SubjAvg)  
-5. [hmrG_SubjAvgStd](https://github.com/BUNPC/Homer3/wiki/hmrG_SubjAvgStd) 
+18. [hmrDeconvHRF_DriftSS](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Functions#hmrDeconvHRF_DriftSS)
