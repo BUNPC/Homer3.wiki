@@ -40,7 +40,7 @@ You can also add multiple stimulus marks by typing multiple time points in the A
 
 <br></br>
 <br></br>
-<img src="images/GUI/MultiTimePoints2.png" width="800">
+<img src="images/GUI/MultiTimePoints2.PNG" width="800">
 <br></br>
 <br></br>
 
