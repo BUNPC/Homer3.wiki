@@ -31,10 +31,16 @@ You can also check the data table of the new condition by selecting the new cond
 <br></br>
 <br></br>
 
-You can also add multiple stimulus marks by typing multiple time points in the Add/Edit edit window. For example, we are adding stim marks time points every 25 seconds starting at t = 22s by typing 22:25:347, as shown in the following figure.
+You can also add multiple stimulus marks by typing multiple time points in the Add/Edit edit window. For example, we are adding stim marks time points every 25 seconds starting at t = 22s by typing 22:25:347, as shown in the following figures.
 <br></br>
 <br></br>
 <img src="images/GUI/MultiTimePoints.png" width="800">
+<br></br>
+<br></br>
+
+<br></br>
+<br></br>
+<img src="images/GUI/MultiTimePoints2.png" width="800">
 <br></br>
 <br></br>
 
