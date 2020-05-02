@@ -30,7 +30,14 @@ You can also check the data table of the new condition by selecting the new cond
 <img src="images/GUI/NewCondition3.png" width="800">
 <br></br>
 <br></br>
- 
+
+You can also add multiple stimulus marks by typing multiple time points in the Add/Edit edit window. For example, we are adding stim marks time points every 25 seconds starting at t = 22s by typing 22:25:347, as shown in the following figure.
+<br></br>
+<br></br>
+<img src="images/GUI/MultiTimePoints.png" width="800">
+<br></br>
+<br></br>
+
 ### Editing stimulus marks:
 Existed stimulus marks can be modified by selecting the stimulus mark in the Stim Window. Another way to do the same thing is to enter the specific time points in the Add/ Edit Stims edit box. 
 For example, if you wish to change the condition label of the first stimulus mark (at the 31.2 time point) to Condition 2, first select the stimulus mark by dragging the mouse cursor over or enter 31.2 in the Add/ Edit Stims edit box, then select the condition label 2, as shown below.
