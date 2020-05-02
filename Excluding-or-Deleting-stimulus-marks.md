@@ -26,3 +26,5 @@ This stimulus mark will disappear in the StimEditGUI, and its record in the user
 <img src="images/GUI/DeleteMark2.png" width="800">
 <br></br>
 <br></br>
+
+NOTE: Any edits to stimulations you make in StimEditGUI will automatically update the data plot window in Homer3 MainGUI.
