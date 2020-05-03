@@ -1,6 +1,6 @@
 ### Homer Input Files (Homer3)
 1. [File formats](https://github.com/BUNPC/Homer3/wiki/HOMER3-file-formats)
-2. [Directory structure and data file organization]()
+2. [Directory structure and data file organization](https://github.com/BUNPC/Homer3/wiki/Directory-structure-and-data-file-organization)
 ### Format for .nirs file (Homer3)
 
 ### Homer Input Files (Homer2)
