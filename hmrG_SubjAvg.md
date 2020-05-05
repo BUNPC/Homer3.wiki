@@ -1,19 +1,20 @@
-SYNTAX:
+**UI Name** :  
+Subj_Average
+
+**Syntax** :
 [yAvgOut, nTrials] = hmrG_SubjAvg(yAvgSubjs, nTrialsSubjs)
 
-UI NAME: Subj_Average
+**Description** :  
+Calculate the block average for all subjects, for all common stimuli across subjects.
 
-DESCRIPTION: Calculate the block average for all subjects, for all common stimuli accross subjects.
+**Inputs** :  
+* yAvgSubjs:  
+* nTrialsSubjs:  
 
-INPUTS:  
-yAvgSubjs:  
-nTrialsSubjs:  
+**Outputs** :  
+* yAvgOut: the averaged results  
+* nTrials: number of trials
 
-OUTPUTS:  
-yAvgOut: the averaged results  
-nTrials:  
-
-USAGE OPTIONS:  
-Subj_Average_on_Concentration_Data: [dcAvg, nTrials] = hmrG_SubjAvg(dcAvgSubjs, nTrialsSubjs) 
- 
-Subj_Average_on_Delta_OD_Data:      [dodAvg, nTrials] = hmrG_SubjAvg(dodAvgSubjs, nTrialsSubjs)
+**Usage Options** :  
+* Subj_Average_on_Concentration_Data: [dcAvg, nTrials] = hmrG_SubjAvg(dcAvgSubjs, nTrialsSubjs) 
+* Subj_Average_on_Delta_OD_Data: [dodAvg, nTrials] = hmrG_SubjAvg(dodAvgSubjs, nTrialsSubjs)
