@@ -1,8 +1,8 @@
-**Syntax**:  
-  data2 = hmrR_BandpassFilt( data, hpf, lpf )  
-
 **UI Name**:  
   Bandpass_Filter  
+
+**Syntax**:  
+  data2 = hmrR_BandpassFilt( data, hpf, lpf )  
 
 **Description**:  
   Perform a bandpass filter on time course data.  
