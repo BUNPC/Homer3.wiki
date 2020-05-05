@@ -7,12 +7,12 @@
 **Description**:  
   Perform a bandpass filter on time course data.  
 
-**Input**:  
+**Inputs**:  
 * data - SNIRF data type containing data time course to filter, time vector, and channels.  
 * hpf - high pass filter frequency (Hz). Typical value is 0 to 0.02.  
 * lpf - low pass filter frequency (Hz). Typical value is 0.5 to 3.  
 
-**Output**:  
+**Outputs**:  
 * data2 - SNIRF data type containing the filtered data time course, time vector, and channels.  
 
 **Usage Options**:  
