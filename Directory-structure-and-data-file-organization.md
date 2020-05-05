@@ -19,7 +19,7 @@ subjD_run01.nirs
 subjE_run01.nirs  
 subjE_run02.nirs  
 subjE_run03.nirs  
-consists of the 5 subjects, subjA, subjB, subjC, subjD and subjE, with 3, 2, 2, 1 and 3 runs respectively, totaling 11 files.  
+consists of the 5 subjects, subjA, subjB, subjC, subjD and subjE, with 3, 2, 2, 1 and 3 runs respectively.  
 
 After loading the group into Homer3, these nirs. format files will be converted to snirf. format files and displayed in the Homer3 GUI, as shown below.
 <br></br>
