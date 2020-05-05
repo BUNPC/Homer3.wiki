@@ -1,17 +1,17 @@
-SYNTAX:  
-dod = hmrR_Intensity2OD( intensity )
-
-UI NAME:  
+**UI Name** :  
 Intensity_to_Delta_OD  
 
-DESCRIPTION:  
-Converts intensity data to optical density  
+**Syntax** :  
+dod = hmrR_Intensity2OD( intensity )
 
-INPUT:  
-intensity - SNIRF data type where the d matrix is intensity  
+**Description** :  
+Convert intensity data to optical density  
 
-OUTPUT:  
-dod - SNIRF data type where the d matrix is change in optical density  
+**Input** :  
+* intensity - SNIRF data type where the d matrix is intensity  
 
-USAGE OPTIONS:  
-Intensity_to_Delta_OD: dod = hmrR_Intensity2OD(data)
+**Output** :  
+* dod - SNIRF data type where the d matrix changes in optical density  
+
+**Usage Options** :  
+* Intensity_to_Delta_OD: dod = hmrR_Intensity2OD(data)
