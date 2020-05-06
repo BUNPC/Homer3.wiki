@@ -1,4 +1,4 @@
-### Main Functions (Homer3)
+### Run Level Functions (Homer3)
 1. [hmrR_PruneChannels](https://github.com/BUNPC/Homer3/wiki/hmrR_PruneChannels)
 2. [hmrR_Intensity2OD](https://github.com/BUNPC/Homer3/wiki/hmrR_Intensity2OD)
 3. [hmrR_PCAFilter](https://github.com/BUNPC/Homer3/wiki/hmrR_PCAFilter) 
@@ -17,10 +17,11 @@
 16. [hmrR_BlockAvg](https://github.com/BUNPC/Homer3/wiki/hmrR_BlockAvg)  
 17. [hmrR_GLM](https://github.com/BUNPC/Homer3/wiki/hmrR_GLM)    
    
-### Statistic Functions (Homer3)
+### Session Level Functions (Homer3)
 1. [hmrS_RunAvg](https://github.com/BUNPC/Homer3/wiki/hmrS_RunAvg)  
 2. [hmrS_RunAvgStd](https://github.com/BUNPC/Homer3/wiki/hmrS_RunAvgStd)
 3. [hmrS_CalcPvalue](https://github.com/BUNPC/Homer3/wiki/hmrS_CalcPvalue)    
+
+### Group Level Functions (Homer3)
 4. [hmrG_SubjAvg](https://github.com/BUNPC/Homer3/wiki/hmrG_SubjAvg)  
 5. [hmrG_SubjAvgStd](https://github.com/BUNPC/Homer3/wiki/hmrG_SubjAvgStd) 
-
