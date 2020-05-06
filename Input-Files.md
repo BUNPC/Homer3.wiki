@@ -1,14 +1,9 @@
 ### Homer Input Files (Homer3)
 1. [File formats](https://github.com/BUNPC/Homer3/wiki/HOMER3-file-formats)
 2. [Directory structure and data file organization](https://github.com/BUNPC/Homer3/wiki/Directory-structure-and-data-file-organization)
-### Format for .nirs file (Homer3)
 
-### Homer Input Files (Homer2)
-
+### Format for .nirs file and conversion tools (Homer2)
 1. [NIRS data file format](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Homer_Input_Files#NIRS_data_file_format)  
-2. [Directory structure and data file organization](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Homer_Input_Files#HOMER2_directory_structure_and_data_file_organization)
-
-### Format for .nirs file (Homer2)
 1. [Converting Hitachi files to .nirs files](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Format_for_.nirs_file_and_sample_.nirs_files#Converting_Hitachi_files_to_.nirs_files)  
 2. [Converting NIRx files to .nirs files](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Format_for_.nirs_file_and_sample_.nirs_files#Converting_NIRx_files_to_.nirs_files)  
 3. [Converting Shimadzu files to .nirs files](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Format_for_.nirs_file_and_sample_.nirs_files#Converting_Shimadzu_files_to_.nirs_files)  
