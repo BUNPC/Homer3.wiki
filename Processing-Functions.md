@@ -23,5 +23,5 @@
 3. [hmrS_CalcPvalue](https://github.com/BUNPC/Homer3/wiki/hmrS_CalcPvalue)    
 
 ### Group Level Functions (Homer3)
-4. [hmrG_SubjAvg](https://github.com/BUNPC/Homer3/wiki/hmrG_SubjAvg)  
-5. [hmrG_SubjAvgStd](https://github.com/BUNPC/Homer3/wiki/hmrG_SubjAvgStd) 
+1. [hmrG_SubjAvg](https://github.com/BUNPC/Homer3/wiki/hmrG_SubjAvg)  
+2. [hmrG_SubjAvgStd](https://github.com/BUNPC/Homer3/wiki/hmrG_SubjAvgStd) 
