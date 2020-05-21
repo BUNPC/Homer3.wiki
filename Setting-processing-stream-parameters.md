@@ -27,8 +27,8 @@ The default provides a simple processing stream as an example consisting of four
 <br></br>
 <br></br>
 
-4. Note that prior to opening the ProcStreamOptionsGUI, please first select the element that you want to check.  
-   * If you wish to check the processing stream for a run (snirf file), select the run in the data tree hierarchy from the Current Processing Element window or select the **Run** button from the Processing Level window. Then the ProcStreamOptionsGUI dialog will look like below.  
+4. Note that prior to opening the ProcStreamOptionsGUI, please first select the element that you want to check.
+* If you wish to check the processing stream for a run (snirf file), select the run in the data tree hierarchy from the Current Processing Element window or select the **Run** button from the Processing Level window. Then the ProcStreamOptionsGUI dialog will look like below.  
 
 <br></br>
 <br></br>
