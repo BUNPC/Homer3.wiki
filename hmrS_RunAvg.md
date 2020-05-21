@@ -1,10 +1,10 @@
-**UI Name** :
+**UI Name** :  
 Run_Average 
 
-**Syntax** :
+**Syntax** :  
 [yAvg, nTrials] = hmrS_RunAvg(yAvgRuns, mlActRuns, nTrialsRuns)
 
-**Description** :
+**Description** :  
 Calculate average HRF of all runs for one subject. 
 
 **Inputs** :
