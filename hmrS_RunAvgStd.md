@@ -1,8 +1,11 @@
-**Syntax**: yAvgStd = hmrS_RunAvgStd(yAvgRuns)
+**Syntax**:  
+yAvgStd = hmrS_RunAvgStd(yAvgRuns)
 
-**UI Name**: Run_Average_Standard_Deviation
+**UI Name**:  
+Run_Average_Standard_Deviation
 
-**Description**: Calculate average HRF standard deviation of all runs for one subject. 
+**Description**:  
+Calculate average HRF standard deviation of all runs for one subject. 
 
 **Inputs**:
 * yAvgRuns:
