@@ -13,7 +13,7 @@ MainGUI, StimEditGUI, ProcStreamEditGUI, ProcStreamOptionsGUI, and PlotProbeGUI.
 8. [Displaying P-values](https://github.com/BUNPC/Homer3/wiki/Displaying-P-values)
 9. [Copying plots to figure](https://github.com/BUNPC/Homer3/wiki/Copying-Plots-to-Figure)  
 10. [Exporting HRF data](https://github.com/BUNPC/Homer3/wiki/Exporting-HRF-data)
-11. [Changing Group](https://github.com/BUNPC/Homer3/wiki/Change-Group)
+11. [Changing Group](https://github.com/BUNPC/Homer3/wiki/Changing-Group)
 12. [Resetting Dataset](https://github.com/BUNPC/Homer3/wiki/Reset-Dataset)
 
 
