@@ -22,7 +22,7 @@ Column 4 is the index of the wavelength from SD.Lambda.
 The SD structure is also incorporated in the .nirs file format, and you can create your own .sd files by using [AtlasViewer](https://github.com/BUNPC/AtlasViewer).
 
 ### NIRS format file
-NIRS format file is the most basic unit of a HOMER data set and contains the result of data acquisition.  
+This file format is becoming obsolete with Homer3 because of the adoption of the SNIRF format to promote a common fNIRS file format to facilitate data sharing. The NIRS format file was the most basic unit of a HOMER2 data set and contains the result of data acquisition.  
 The NIRS format contains the following variables:  
 <br></br>
 <br></br>
