@@ -29,7 +29,7 @@ in the Matlab command window.
 Then the SnirfClass object will be loaded into Matlab workspace, and the format is shown below:
 <br></br>
 <br></br>
-<img src="images/snirfLoader/snirfObj.PNG" width="400">
+<img src="images/InputFiles/snirfObj.PNG" width="400">
 <br></br>
 <br></br>
 Detailed descriptions about the format could be found from [this link](https://github.com/fNIRS/snirf/blob/master/snirf_specification.md#snirf-data-format-summary).
