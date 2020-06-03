@@ -2,11 +2,11 @@
 
 When loading .nirs files into Homer3 for the first time, Homer3 will automatically convert the .nirs format files to the equivalent .snirf files and store the generated .snirf file in the same folder.
 
-Homer3 provides the SnirfClass function that reads and writes .snirf files. The SnirfClass function is in the below path: 
+Homer3 provides the SnirfClass function to manage .snirf files. The SnirfClass object definition is in the below path: 
 
 `...\Homer3\DataTree\AcquiredData\Snirf\SnirfClass.m`
 
-To load a .snirf file into Matlab workspace outside Homer3 GUI, you need to provide a file path and the name of the snirf file, and use the following code:  
+To load a .snirf file into Matlab workspace outside Homer3 GUI, you need to provide a file path and the name of the snirf file, and use the following method:  
 
 `snirfObj = SnirfClass('path\snirf_to_be_loaded.snirf');`
 
