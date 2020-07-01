@@ -36,7 +36,7 @@ Use the Repository menu to pull the latest version from GitHub.
 
 ![Pull the latest version with the Repository menu](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/pull.png)
 
-If the pull does not go smoothly, discard all changes you have made to the repository from the Branch menu and try again. WARNING: This will erase any files you have added to the repository such as user functions and config files.
+If the pull does not go smoothly, stash or discard all changes you have made to the repository from the Branch menu and try again. WARNING: This will erase any files you have added to the repository such as user functions and config files.
 
  ![Discard all changes from the Branch menu](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/delete.png)
 
