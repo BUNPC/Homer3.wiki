@@ -26,10 +26,10 @@ Homer3 can now be [run](https://github.com/BUNPC/Homer3/wiki/Download-and-Instal
 
 2. Select Clone Repository. Use the URL tab to clone the repository. Type in the repo url: `https://github.com/BUNPC/Homer3` and select a location to download it to.
 
-3. ![Clone the image using the URL tab](https://imgur.com/axrNB5n)
+3. ![Clone the image using the URL tab](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/clone.png)
 
-4. ![Discard all changes from the Branch menu](https://imgur.com/QJW4BH0)
+4. ![Discard all changes from the Branch menu](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/delete.png)
 
-5. ![Pull the latest version with the Repository menu](https://imgur.com/KAa9r1a)
+5. ![Pull the latest version with the Repository menu](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/pull.png)
 
 
