@@ -32,7 +32,7 @@ Homer3 can now be [run](https://github.com/BUNPC/Homer3/wiki/Download-and-Instal
 
 ### Updating Homer3
 
-Stash or discard all changes you have made to the repository from the Branch menu. WARNING: This will ERASE any files you have added to the application directory such as User Functions and config files, and remove any changes you have made to Homer's files! If you want to update Homer3 without deleting added added files such as User Functions, see [above]( Use the Repository menu to pull the latest version from GitHub.  ![Pull the latest version with the Repository menu](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/pull.png)).
+Stash or discard all changes you have made to the repository from the Branch menu. WARNING: This will ERASE any files you have added to the application directory such as User Functions and config files, and remove any changes you have made to Homer's files! If you want to update Homer3 without deleting added added files such as User Functions, see [above](https://github.com/BUNPC/Homer3/wiki/Installing-and-updating-Homer3-with-Git-or-GitHub-Desktop#updating-homer3).
 
 ![Discard all changes from the Branch menu](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/delete.png)
 
