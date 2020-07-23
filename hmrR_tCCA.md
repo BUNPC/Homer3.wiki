@@ -1,6 +1,6 @@
 ## tCCA extension for the General Linear Model
 This document provides a brief introduction to the use of temporally embedded Canonical Correlation Analysis (tCCA) to generate more optimal nuisance regressors for the General Linear Model in fNIRS using the Homer3 toolbox. The method and its extensive evaluation and validation were published in NeuroImage 208 (2020), the manuscript can be accessed [here](https://pubmed.ncbi.nlm.nih.gov/31870944/) (DOI: 10.1016/j.neuroimage.2019.116472).  
-This documentation could be found under \Homer3\FuncRegistry\UserFunctions\tcca_glm\docu.pdf if you have downloaded Homer3.
+This documentation could also be found under \Homer3\FuncRegistry\UserFunctions\tcca_glm\docu.pdf if you have downloaded Homer3.
 ### What does the method do?
 * It reduces nuisance signals in fNIRS, which leads to a more robust estimation of evoked brain activity.
 * GLM with tCCA flexibly combines any available auxiliary signals into optimal nuisance regressors. The most important signals to use are short separation fNIRS channels and motion (accelerometer) measured at the head.
