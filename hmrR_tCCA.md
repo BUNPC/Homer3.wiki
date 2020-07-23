@@ -1,5 +1,6 @@
 ## tCCA extension for the General Linear Model
-This document provides a brief introduction to the use of temporally embedded Canonical Correlation Analysis (tCCA) to generate more optimal nuisance regressors for the General Linear Model in fNIRS using the Homer3 toolbox. The method and its extensive evaluation and validation were published in NeuroImage 208 (2020), the manuscript can be accessed [here](https://pubmed.ncbi.nlm.nih.gov/31870944/) (DOI: 10.1016/j.neuroimage.2019.116472).
+This document provides a brief introduction to the use of temporally embedded Canonical Correlation Analysis (tCCA) to generate more optimal nuisance regressors for the General Linear Model in fNIRS using the Homer3 toolbox. The method and its extensive evaluation and validation were published in NeuroImage 208 (2020), the manuscript can be accessed [here](https://pubmed.ncbi.nlm.nih.gov/31870944/) (DOI: 10.1016/j.neuroimage.2019.116472).  
+This documentation could be found under \Homer3\FuncRegistry\UserFunctions\tcca_glm\docu.pdf if you have downloaded Homer3.
 ### What does the method do?
 * It reduces nuisance signals in fNIRS, which leads to a more robust estimation of evoked brain activity.
 * GLM with tCCA flexibly combines any available auxiliary signals into optimal nuisance regressors. The most important signals to use are short separation fNIRS channels and motion (accelerometer) measured at the head.
@@ -35,14 +36,18 @@ Please note that by default we do not bandpass filter the data, but only low-pas
 **BandpassFilt**: You can choose any typical fNIRS band here. Please note that the tCCA step might perform less good when higher frequency noise is not excluded (lpf high).  
 **flagtCCA**: Turns the tCCA method on (1) or off (0).  
 **tCCAparams**:	The main parameters for tCCA analysis, as identified and evaluated in the NeuroImage publication: [timeLag stepSize corrThresh]  
-* **timeLag**: overall timespan in seconds, across which temporal embedding is performed. Default: 3s.  
-* **stepSize**: the step size (Δt) in samples for each time shift of auxiliary signals in the temporal embedding step. NOTE: The effective time shift will depend on your data’s sample frequency! Default: 2 samples  
-* **corrThresh**: Correlation threshold. If <=1, this threshold will keep only those tCCA regressors for the GLM nuisance removal that have a canonical correlation with fNIRS signals in the CCA space that is greater than corrThresh. If set to 0, all regressors will be used. 			Default: 0.3.  If corrThresh is set to an integer >1, a fixed	number of tCCA regressors set by the user will be used in the GLM, 			selected by their correlation in descending order. Use this to avoid overfitting or to have better control over the total number and ratio of regressors in the GLM.  
+* **timeLag**: overall timespan in seconds, across which temporal embedding is performed.  
+Default: 3s.  
+* **stepSize**: the step size (Δt) in samples for each time shift of auxiliary signals in the temporal embedding step. NOTE: The effective time shift will depend on your data’s sample frequency!  
+Default: 2 samples  
+* **corrThresh**: Correlation threshold. If <=1, this threshold will keep only those tCCA regressors for the GLM nuisance removal that have a canonical correlation with fNIRS signals in the CCA space that is greater than corrThresh. If set to 0, all regressors will be used.   
+Default: 0.3.  If corrThresh is set to an integer>1, a fixed number of tCCA regressors set by the user will be used in the GLM, selected by their correlation in descending order. Use this to avoid overfitting or to have better control over the total number and ratio of regressors in the GLM.  
 
 **tCCAaux_inx**: indices of the auxiliary signals in the .snirf file that are to be used for the tCCA regression. NOTE: to not introduce additional noise, exclude auxiliary channels that are noisy or do not carry meaningful signals.  
 **rhoSD_ssThresh**: Same parameter as in the hmR_GLM function. Threshold to detect short separation channels in the data. All signals measured with a source-detector separation < rhoSD_ssThresh will be used as short separation channels and added to the auxiliary signals to find nuisance regressors in the tCCA step.  
 **runIdxResting**: Index of the run (dataset) that contains the resting data to be used for the tCCA filter training. We recommend to position your resting state data as the first run and set runIdxResting = 1. If your resting run is not the first, the tCCA function will skip all runs up to the training run to generate the tCCA filter and will not output any regressors before the filter is learnt. In that case, simply re-run the whole session after your first execution to generate results for the previous runs as well.  
-**tResting**: Window in seconds [start stop] to be used in the resting state run for tCCA training. We recommend setting the start time to at least a few seconds after the begin of the resting state run to make sure all signals are settled and no major artifacts are present. For better statistical performance, the window should not be shorter than 60s. Default: [30 210]  (180s).
+**tResting**: Window in seconds [start stop] to be used in the resting state run for tCCA training. We recommend setting the start time to at least a few seconds after the begin of the resting state run to make sure all signals are settled and no major artifacts are present. For better statistical performance, the window should not be shorter than 60s.  
+Default: [30 210]  (180s).
 
 
 
