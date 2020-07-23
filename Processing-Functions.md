@@ -15,7 +15,8 @@
 14. [hmrR_OD2Conc](https://github.com/BUNPC/Homer3/wiki/hmrR_OD2Conc)
 15. [hmrR_MotionCorrectCbsi](https://github.com/BUNPC/Homer3/wiki/hmrR_MotionCorrectCbsi)
 16. [hmrR_BlockAvg](https://github.com/BUNPC/Homer3/wiki/hmrR_BlockAvg)  
-17. [hmrR_GLM](https://github.com/BUNPC/Homer3/wiki/hmrR_GLM)    
+17. [hmrR_GLM](https://github.com/BUNPC/Homer3/wiki/hmrR_GLM)
+18. [hmrR_tCCA](https://github.com/BUNPC/Homer3/wiki/hmrR_tCCA)    
    
 ### Session Level Functions (Homer3)
 1. [hmrS_RunAvg](https://github.com/BUNPC/Homer3/wiki/hmrS_RunAvg)  
