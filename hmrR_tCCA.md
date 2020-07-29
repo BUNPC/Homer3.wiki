@@ -27,7 +27,7 @@ c. Don’t use too short (<60s) or very long (>10min) segments for training (the
 You can simply add the hmrR_tCCA function to your processing stream, usually directly preceding the hmR_GLM function. Please refer to the example processing streams tCCA_xmpl_procStream_Gauss.cfg, and tCCA_xmpl_procStream_Canonical.cfg that are provided with this documentation under …\Homer3\FuncRegistry\UserFunctions\tcca_glm\ and explained in the following:
 <br></br>
 <br></br>
-<img src="images/Functions/tcca2.png" width="800">
+<img src="images/Functions/tcca2.PNG" width="800">
 <br></br>
 <br></br>
 Please note that by default we do not bandpass filter the data, but only low-pass filter by setting hpf = 0. The low frequencies are rejected by polynomial drift regression in the GLM, and the slow signals in the tCCA regressors. Also, please note that by default we use gaussian basis functions (idxBasis =1) in the GLM. To use the tCCA regressors in the hmrR_GLM function, the flagNuisanceRMethod needs to be set to 3.
