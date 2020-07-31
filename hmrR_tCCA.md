@@ -34,7 +34,9 @@ Please note that by default we do not bandpass filter the data, but only low-pas
 
 ### Remarks on parameter selection  
 **BandpassFilt**: You can choose any typical fNIRS band here. Please note that the tCCA step might perform less good when higher frequency noise is not excluded (lpf high).  
+
 **flagtCCA**: Turns the tCCA method on (1) or off (0).  
+
 **tCCAparams**:	The main parameters for tCCA analysis, as identified and evaluated in the NeuroImage publication: [timeLag stepSize corrThresh]  
 * **timeLag**: overall timespan in seconds, across which temporal embedding is performed.  
 Default: 3s.  
@@ -45,8 +47,11 @@ Default: 0.3.  If corrThresh is set to an integer>1, a fixed number of tCCA regr
 
 **tCCAaux_inx**: indices of the auxiliary signals in the .snirf file that are to be used for the tCCA regression. NOTE: to not introduce additional noise, exclude auxiliary channels that are noisy or do not carry meaningful signals.  
 **rhoSD_ssThresh**: Same parameter as in the hmR_GLM function. Threshold to detect short separation channels in the data. All signals measured with a source-detector separation < rhoSD_ssThresh will be used as short separation channels and added to the auxiliary signals to find nuisance regressors in the tCCA step.  
+
 **ss_ch_inx**: Short separation channel index. Starts from one; ends with the total number of short separation channels.   
+
 **runIdxResting**: Index of the run (dataset) that contains the resting data to be used for the tCCA filter training. We recommend to position your resting state data as the first run and set runIdxResting = 1. If your resting run is not the first, the tCCA function will skip all runs up to the training run to generate the tCCA filter and will not output any regressors before the filter is learnt. In that case, simply re-run the whole session after your first execution to generate results for the previous runs as well.  
+
 **tResting**: Window in seconds [start stop] to be used in the resting state run for tCCA training. We recommend setting the start time to at least a few seconds after the begin of the resting state run to make sure all signals are settled and no major artifacts are present. For better statistical performance, the window should not be shorter than 60s.  
 Default: [30 210]  (180s).
 
