@@ -6,6 +6,7 @@ b) hmrR_BandpassFilt: performs a band-pass filter on optical density data;
 c) hmrR_OD2Conc: converts the filtered optical density to hemoglobin concentration;  
 d) hmrR_BlockAvg: and finally calculates the average hemodynamic response function (HRF).
 <br></br>
+<br></br>
 <img src="images/Functions/typicalCFG01.PNG" width="800">
 <br></br>
 
@@ -16,6 +17,7 @@ b) hmrR_BandpassFilt: performs a band-pass filter on optical density data;
 c) hmrR_OD2Conc: converts the filtered optical density to hemoglobin concentration;  
 d) hmrR_GLM: and finally estimates the HRF using GLM analysis.
 <br></br>
+<br></br>
 <img src="images/Functions/typicalCFG02.PNG" width="900">
 <br></br>
 Here, these parameter settings build a design matrix with Gaussian basis functions, 3 drift regressors AND with a short separation regressor based on the nearest SS channel.
@@ -25,7 +27,7 @@ fNIRS allows measurements in relatively unrestrained environments and is prone t
 The following is a typical processing stream including the functions of pruning channels, identifying and rejecting MAs.
 <br></br>
 <br></br>
-<img src="images/Functions/typicalCFG03.PNG" width="800">
+<img src="images/Functions/typicalCFG03.PNG" width="600">
 <br></br>
 <br></br>
 hmrR_PruneChannels is used to prune channels from the measurement list if their signal is too weak, too strong, or their standard deviation is too great. Whether the data meets these conditions depends on the parameters of this function: dRange, SNRthresh, SDrange, and reset.
