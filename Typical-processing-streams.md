@@ -10,8 +10,8 @@ d) hmrR_BlockAvg: and finally calculates the average hemodynamic response functi
 <img src="images/Functions/typicalCFG01.PNG" width="800">
 <br></br>
 
-### GLM
-You can also estimate the HRF using GLM analysis by incorporating the GLM function in the basic stream. The following processing stream provides typical processing and parameters for short-separation regression using the GLM approach, typically including four functions:  
+### GLM analysis
+You can also estimate the HRF using general linear model (GLM) analysis by incorporating the GLM function in the basic stream. The following processing stream provides typical processing and parameters for short-separation regression using the GLM approach, typically including four functions:  
 a) hmrR_Intensity2OD: converts raw data to optical density;  
 b) hmrR_BandpassFilt: performs a band-pass filter on optical density data;  
 c) hmrR_OD2Conc: converts the filtered optical density to hemoglobin concentration;  
