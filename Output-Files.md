@@ -35,7 +35,7 @@ After loading groupResults.mat in Matlab command window, if you want to look at 
 >> group(1).subjs(3).runs(2).procStream.output
 <br></br>
 <br></br>
-<img src="images/OutputFiles/example01a.PNG" width="300">
+<img src="images/OutputFiles/example01a.PNG" width="500">
 <br></br>
 <br></br>
 
@@ -45,7 +45,7 @@ You could also access the acquired data this way:
 >> group(1).subjs(3).runs(2).procStream.acquired
 <br></br>
 <br></br>
-<img src="images/OutputFiles/example01b.PNG" width="400">
+<img src="images/OutputFiles/example01b.PNG" width="600">
 <br></br>
 <br></br>
 
