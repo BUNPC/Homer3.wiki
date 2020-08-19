@@ -1,7 +1,7 @@
 ## MAT files
 After processing fNIRS datasets with Homer3, several .mat files containing all acquired data and derived data will be generated.  
 Here is an example based on the group file structure below which shows where to find these .mat files. 
-In this instruction, .nirs files are stored in the Group01 folder and organized in this way:
+In this instruction, .nirs files are stored in the Group01 folder and organized in this way :
 <br></br>
 <br></br>
 <img src="images/OutputFiles/groupfolder02.PNG" width="250">
