@@ -7,7 +7,8 @@ In this instruction, .nirs files are stored in the Group01 folder and organized 
 <img src="images/OutputFiles/groupfolder01.PNG" width="200">
 <br></br>
 <br></br>
-(NOTE that more details about directory structure and data file organization can be found from [here](https://github.com/BUNPC/Homer3/wiki/Directory-structure-and-data-file-organization))
+NOTE that any directory that contains one or more files with the .nirs extension is considered by Homer3 to be a group, organized into sub-groups called sessions or subjects. Subject level analysis is the average of runs for that subject.  
+More details about directory structure and data file organization can be found from [here](https://github.com/BUNPC/Homer3/wiki/Directory-structure-and-data-file-organization).
 
 After loading and processing these datasets with Homer3, .mat files for 
 * **each run** (subj01_run01.mat, subj01_run02.mat, subj01_run03.mat, subj02_run01.mat…);
