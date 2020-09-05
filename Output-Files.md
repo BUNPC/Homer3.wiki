@@ -4,7 +4,7 @@ Here is an example based on the group file structure below which shows where to 
 In this instruction, .nirs files are stored in the Group01 folder and organized in this way :
 <br></br>
 <br></br>
-<img src="images/OutputFiles/groupfolder01.PNG" width="250">
+<img src="images/OutputFiles/groupfolder01.PNG" width="200">
 <br></br>
 <br></br>
 (NOTE that more details about directory structure and data file organization can be found from [here](https://github.com/BUNPC/Homer3/wiki/Directory-structure-and-data-file-organization))
