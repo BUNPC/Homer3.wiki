@@ -1,10 +1,10 @@
 ## MAT files
 After processing fNIRS datasets with Homer3, several .mat files containing all acquired data and derived data will be generated.  
 Here is an example based on the group file structure below which shows where to find these .mat files. 
-In this instruction, .nirs files are stored in the Group01 folder and organized in this way:
+In this instruction, .nirs files are stored in the Group01 folder and organized in this way :
 <br></br>
 <br></br>
-<img src="images/OutputFiles/groupfolder02.PNG" width="300">
+<img src="images/OutputFiles/groupfolder02.PNG" width="250">
 <br></br>
 <br></br>
 (NOTE that more details about directory structure and data file organization can be found from [here](https://github.com/BUNPC/Homer3/wiki/Directory-structure-and-data-file-organization))
@@ -35,7 +35,7 @@ After loading groupResults.mat in Matlab command window, if you want to look at 
 >> group(1).subjs(3).runs(2).procStream.output
 <br></br>
 <br></br>
-<img src="images/OutputFiles/example01a.png" width="300">
+<img src="images/OutputFiles/example01a.PNG" width="400">
 <br></br>
 <br></br>
 
@@ -45,7 +45,7 @@ You could also access the acquired data this way:
 >> group(1).subjs(3).runs(2).procStream.acquired
 <br></br>
 <br></br>
-<img src="images/OutputFiles/example01b.png" width="400">
+<img src="images/OutputFiles/example01b.PNG" width="800">
 <br></br>
 <br></br>
 
@@ -55,7 +55,7 @@ After loading the groupResults.mat in Matlab command window, you could look at t
 >> group(1).subjs(3).procStream.output
 <br></br>
 <br></br>
-<img src="images/OutputFiles/example02a.png" width="300">
+<img src="images/OutputFiles/example02a.PNG" width="300">
 <br></br>
 <br></br>
 
