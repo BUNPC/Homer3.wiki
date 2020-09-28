@@ -1,1 +1,1 @@
-TBD
+This page provides examples of how to use Homer's functions without the Homer3 GUI.
