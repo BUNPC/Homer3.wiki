@@ -18,7 +18,7 @@ Homer3 can now be [run](https://github.com/BUNPC/Homer3/wiki/Download-and-Instal
 
 3. Run `git pull`.
 
-# Managing your Homer3 installation with GitHub Desktop
+# Managing your Homer3 source installation with GitHub Desktop
 
 Install GitHub Desktop. Installation links for Windows and MacOS are available [here](https://desktop.github.com/).
 
