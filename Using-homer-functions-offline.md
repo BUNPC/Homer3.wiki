@@ -1,4 +1,5 @@
 This page provides examples of how to use Homer's functions without the Homer3 GUI. Codes and data files on this page could be found from **\Homer3\SubjDataSample\Example_RunFuncOffline** under your Homer3 root folder.  
+
 Note: Before running these codes, first add the Homer3 folder into the Matlab path. To do this, change the current folder to the Homer3 root folder and type  `setpaths`  in the Matlab command window. 
 
 ### Example1: Raw_to_DeltaConc_Example.m  
