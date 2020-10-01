@@ -1,5 +1,6 @@
-Homer3 provides multiple functions that could be directly used to build processing streams for advanced fNIRS data analysis.  
-Please refer to the typical processing streams from [here](https://github.com/BUNPC/Homer3/wiki/Typical-processing-streams).
+Homer3 provides multiple functions that could be directly used to build processing streams for advanced fNIRS data analysis. Please refer to the typical processing streams from [here](https://github.com/BUNPC/Homer3/wiki/Typical-processing-streams).  
+
+These functions can also be used without Homer3 GUI. Please follow [this instruction](https://github.com/BUNPC/Homer3/wiki/Using-homer-functions-offline) for more details.
 
 ### Run Level Functions (Homer3)
 1. [hmrR_BandpassFilt](https://github.com/BUNPC/Homer3/wiki/hmrR_BandpassFilt)
