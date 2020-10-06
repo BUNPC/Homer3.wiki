@@ -7,16 +7,16 @@ See also: [Updating Homer3 with Git](https://github.com/BUNPC/Homer3/wiki/Instal
 In addition to this if you do NOT have Matlab installed on your computer you will want to be able to run the executable that is included in the project. To do this follow this additional step:
 
 ### Windows:
-Download and install the 64-bit MATLAB Runtime R2017b (9.3) for Windows from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html). 
+Download and install the 64-bit MATLAB Runtime R2019b (9.3) for Windows from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html). 
 
 ### Mac:
-Download and install the 64-bit MATLAB Runtime R2017b (9.3) for Mac from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html).  
+Download and install the 64-bit MATLAB Runtime R2019b (9.3) for Mac from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html).  
 
 # Installation
 ## Installing and running Homer3 if you do NOT have Matlab:
 ### Windows:
 
-* Download and install [Homer3](https://github.com/BUNPC/Homer3) and [MATLAB Runtime for Windows](https://www.mathworks.com/products/compiler/matlab-runtime.html) (R2017b version is recommended).
+* Download and install [Homer3](https://github.com/BUNPC/Homer3) and [MATLAB Runtime for Windows](https://www.mathworks.com/products/compiler/matlab-runtime.html) (R2019b version is recommended).
 * In File Browser (or Windows Explorer in older Windows versions) navigate to the homer3 root folder you have just downloaded and unzipped. 
 * Go into the Install folder and find and unzip the file homer3_install_win.zip. Please make sure that the unzipped folder is called homer3_install. If this folder already existed because of an older version, then you must rename that folder before unzipping this new install file.
 * Go into the newly created homer3_install folder and double click on the file setup.bat. This should start the installation process. When it finishes you should see a Homer3 icon on your Desktop.
@@ -24,7 +24,7 @@ Download and install the 64-bit MATLAB Runtime R2017b (9.3) for Mac from the [Ma
 
 ### Mac:
 
-* Download and install [Homer3](https://github.com/BUNPC/Homer3) and [MATLAB Runtime for Mac](https://www.mathworks.com/products/compiler/matlab-runtime.html) (R2017b version is recommended).
+* Download and install [Homer3](https://github.com/BUNPC/Homer3) and [MATLAB Runtime for Mac](https://www.mathworks.com/products/compiler/matlab-runtime.html) (R2019b version is recommended).
 * In Finder navigate to the homer3 root folder you have just downloaded and unzipped. 
 * Go into the Install folder and find and unzip the file homer3_install_mac.zip. Please make sure that the unzipped folder is called homer3_install. If this folder already existed because of an older version, then you must rename that folder before unzipping this new install file.
 * Go into the newly created homer3_install folder and double click on the file setup.command. This should start the installation process. When it finishes you should see a Homer3.command icon on your Desktop along with a link to a sample data folder called 'SubjDataSample'.
