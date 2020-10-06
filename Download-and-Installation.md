@@ -7,10 +7,10 @@ See also: [Updating Homer3 with Git](https://github.com/BUNPC/Homer3/wiki/Instal
 In addition to this if you do NOT have Matlab installed on your computer you will want to be able to run the executable that is included in the project. To do this follow this additional step:
 
 ### Windows:
-Download and install the 64-bit MATLAB Runtime R2019b (9.3) for Windows from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html). 
+Download and install the 64-bit MATLAB Runtime R2019b (9.7) for Windows from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html). 
 
 ### Mac:
-Download and install the 64-bit MATLAB Runtime R2019b (9.3) for Mac from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html).  
+Download and install the 64-bit MATLAB Runtime R2019b (9.7) for Mac from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html).  
 
 # Installation
 ## Installing and running Homer3 if you do NOT have Matlab:
