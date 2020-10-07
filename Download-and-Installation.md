@@ -3,16 +3,14 @@
 Homer3 can be used via the MATLAB Runtime Environment if you do not own a MATLAB license.
 
 ### Windows:
-Download and install the 64-bit MATLAB Runtime R2019b (9.7) for Windows from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html).
-
+* Download and install the 64-bit MATLAB Runtime R2019b (9.7) for Windows from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html).
 * Download and install the [Homer3 release](https://github.com/BUNPC/Homer3/releases/tag/v1.25.10) from GitHub. Be sure to download the .zip file that matches your platform!
 * Navigate to the homer3_install folder you have just downloaded and unzipped. 
 * Double click on the file setup.bat. This should start the installation process. When it finishes you should see a Homer3 icon on your Desktop.
 * You can now execute Homer3 by double clicking the Homer3 icon on the desktop.
 
 ### Mac:
-Download and install the 64-bit MATLAB Runtime R2019b (9.7) for Mac from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html).
-
+* Download and install the 64-bit MATLAB Runtime R2019b (9.7) for Mac from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html).
 * Download and install the [Homer3 release](https://github.com/BUNPC/Homer3/releases/tag/v1.25.10) from GitHub. Be sure to download the .zip file that matches your platform!
 * In Finder, navigate to the homer3_install folder you have just downloaded and unzipped. 
 * Double click on the file setup.bat. This should start the installation process. When it finishes you should see a Homer3 icon on your Desktop.
