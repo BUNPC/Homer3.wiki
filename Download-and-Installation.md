@@ -30,9 +30,9 @@ Open MATLAB and in the command window, change the current folder to the Homer3 r
 
 <pre> >> setpaths</pre>
 
-This will set all the required matlab search paths for Homer3. Note: this step should be done every time a new Matlab session is started. 
+This will set all the required MATLAB search paths for Homer3. Note: this step should be done every time a new MATLAB session is started. 
 
-At this point you should be ready to start Homer3 from the Matlab command window. 
+At this point you should be ready to start Homer3 from the MATLAB command window. 
 
 To run:
 
