@@ -1,9 +1,3 @@
-# Download
-
-In addition to this if you do NOT have Matlab installed on your computer you will want to be able to run the executable that is included in the project. To do this follow this additional step:
-
-# Installation
-
 ## Installing and running Homer3 if you do NOT have MATLAB:
 
 Homer3 can be used via the MATLAB Runtime Environment if you do not own a MATLAB license.
