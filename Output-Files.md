@@ -1,6 +1,6 @@
 ## MAT files
-After processing fNIRS datasets with Homer3, several .mat files containing all acquired data and derived data will be generated.  
-Here is an example based on the group file structure below which shows where to find these .mat files. 
+After processing fNIRS datasets with Homer3, groupResults.mat file will be generated automatically. Here is an example based on the group file structure below which shows how to access data from the groupResults.mat file.  
+
 In this instruction, .nirs files are stored in the Group01 folder and organized in this way :
 <br></br>
 <br></br>
@@ -10,19 +10,6 @@ In this instruction, .nirs files are stored in the Group01 folder and organized 
 NOTE：Any directory that contains one or more files with the .nirs extension is considered by Homer3 to be a group, organized into sub-groups called sessions or subjects. Subject level analysis is the average of runs for that subject.  
 More details about directory structure and data file organization can be found from [here](https://github.com/BUNPC/Homer3/wiki/Directory-structure-and-data-file-organization).
 
-After loading and processing these datasets with Homer3, .mat files for 
-* **each run** (subj01_run01.mat, subj01_run02.mat, subj01_run03.mat, subj02_run01.mat…);
-* **each subject** (subj01.mat, subj02.mat, subj03.mat, subj04.mat, subj05.mat);
-* **group** (Group01.mat);
-* and **groupResults.mat** file  
-would be generated and stored under the Group01 folder:
-<br></br>
-<br></br>
-<img src="images/OutputFiles/matfiles.PNG" width="500">
-<br></br>
-<br></br>
-All data for each run is stored in the corresponding run-level .mat file; data for each subject is stored in the corresponding subject-level .mat file; and the group-level data is stored in the Group01.mat.  
-<br></br>
 groupResults.mat contains the entire data tree, an array of group objects (and their subject and run objects), BUT with empty procStream.output. In the groupResults.mat file, the run elements in the data tree have empty acquired data fields, in addition to the procStream.output. When the current element in Homer3 MainGUI is a run, procStream.output is loaded from the corresponding .mat file AND acquired data is loaded from the corresponding acquisition file.
 
 ## Accessing data in groupResults.mat file
