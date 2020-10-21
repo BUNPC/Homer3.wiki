@@ -1,5 +1,5 @@
-## MAT files
-After processing fNIRS datasets with Homer3, groupResults.mat file will be generated automatically. Here is an example based on the group file structure below which shows how to access data from the groupResults.mat file.  
+
+After processing fNIRS datasets with Homer3, groupResults.mat file will be generated automatically. Here is an example based on the group file structure below which shows how to access data in the groupResults.mat file.  
 
 In this instruction, .nirs files are stored in the Group01 folder and organized in this way :
 <br></br>
