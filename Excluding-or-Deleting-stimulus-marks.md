@@ -29,5 +29,6 @@ This stimulus mark will disappear in the StimEditGUI, and its record in the data
 
 NOTE: After making changes in the StimEditGUI, you then need to save the changes back to the snirf file by clicking the '**Save to file**' button. If you don’t save this change back to the snirf file, then it will have no effect in Homer3 MainGUI.
 <br></br>
+<br></br>
 <img src="images/GUI/SaveMark.png" width="800">
 <br></br>
