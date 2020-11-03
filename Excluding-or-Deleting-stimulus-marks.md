@@ -2,7 +2,7 @@
 To exclude a stimulus mark, drag the mouse over the stimulus mark that you want to exclude and a dialog will appear as shown below. Click the **Toggle active on/off** button in the pop-up menu. Here we selected the third stimulus mark (at the 91.2 time point) as an example.
 <br></br>
 <br></br>
-<img src="images/GUI/ExcludeMark.png" width="800">
+<img src="images/GUI/ExcludeMark_v02.png" width="800">
 <br></br>
 <br></br>
 After that, the selected stimulus mark will be dashed in the StimEditGUI, as well as in the Homer3 GUI. The value of this stimulus mark will change to -1 from 1 automatically in the user data table. This does not delete the stimulus mark but only makes it excluded from the HRF calculation.
