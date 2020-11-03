@@ -9,7 +9,7 @@ The StimEditGUI is an independent GUI that allows the user to create, delete, an
 The StimEditGUI looks like below:
 <br></br>
 <br></br>
-<img src="images/GUI/StimEditGUI_v02.PNG" width="600">
+<img src="images/GUI/StimEditGUI_v02.PNG" width="800">
 <br></br>
 <br></br>
 
