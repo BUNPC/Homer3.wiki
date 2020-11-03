@@ -59,3 +59,13 @@ After that, the first mark will turn to red in the Stim window. The record of th
 <br></br>
 
 NOTE that after making changes in the StimEditGUI, you need to click the 'Save to file' button to save the changes back to the snirf file. If you don’t save this change back to the snirf file, it will have no effects in Homer3 MainGUI.
+
+### Renaming conditions:
+The name of condition labels can be modified in the StimEditGUI. To do that, click the **Rename condition** button and enter a new name in the pop-up dialog, as shown below.
+<br></br>
+<br></br>
+<img src="images/GUI/RenameConds_v02.png" width="800">
+<br></br>
+<br></br>
+
+NOTE: Due to a bug in the latest Homer3 version, new condition names have a one character limit. This will be fixed in a near future Homer3 release. For now please name the new condition using only one character.
