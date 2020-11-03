@@ -6,7 +6,7 @@ The table has a row of edit windows for each stimulus mark includes, and each ro
 <img src="images/GUI/UserDataTable.png" width="300">
 <br></br>
 <br></br>
-You can change the time point and values to edit a stimulus mark. For example, if you wish to exclude the first mark of condition 1, change the value in the third column from 1 to -1, then the mark will be dashed. The trial will be excluded from the HRF calculation if you save the change to SNIRF file.
+You can change the time point and values to edit a stimulus mark. For example, if you wish to exclude the first mark of condition 1, change the value in the third column from 1 to -1, then the mark will be dashed. The trial will be excluded from the HRF calculation if you save the change to SNIRF file by clicking the '_**Save to file**_' button.
 <br></br>
 <br></br>
 <img src="images/GUI/UserDataTable2_v02.png" width="800">
