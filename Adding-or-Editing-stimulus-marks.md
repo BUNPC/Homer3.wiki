@@ -58,3 +58,4 @@ After that, the first mark will turn to red in the Stim window. The record of th
 <br></br>
 <br></br>
 
+NOTE that after making changes in the StimEditGUI, you need to click the 'Save to file' button to save the changes back to the snirf file. If you don’t save this change back to the snirf file, it will have no effects in Homer3 MainGUI.
