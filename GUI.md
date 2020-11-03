@@ -21,9 +21,8 @@ MainGUI, StimEditGUI, ProcStreamEditGUI, ProcStreamOptionsGUI, and PlotProbeGUI.
 
 1. [Starting StimEditGUI](https://github.com/BUNPC/Homer3/wiki/Starting-StimEditGUI)
 2. [Excluding or Deleting stimulus marks](https://github.com/BUNPC/Homer3/wiki/Excluding-or-Deleting-stimulus-marks)
-3. [Adding or Editing stimulus marks](https://github.com/BUNPC/Homer3/wiki/Adding-or-Editing-stimulus-marks)
-4. [Renaming conditions](https://github.com/BUNPC/Homer3/wiki/Rename-Conditions)  
-5. [User Data Table](https://github.com/BUNPC/Homer3/wiki/User-Data-Table)
+3. [Adding or Editing stimulus marks](https://github.com/BUNPC/Homer3/wiki/Adding-or-Editing-stimulus-marks) 
+4. [User Data Table](https://github.com/BUNPC/Homer3/wiki/User-Data-Table)
 
 
 ## ProcStreamEdit & ProcStreamOptions GUI
