@@ -9,8 +9,7 @@ The StimEditGUI is an independent GUI that allows the user to create, delete, an
 The StimEditGUI looks like below:
 <br></br>
 <br></br>
-<img src="images/GUI/StimEditGUI.PNG" width="600">
+<img src="images/GUI/StimEditGUI_v02.PNG" width="600">
 <br></br>
 <br></br>
-Note that any changes in the StimEditGUI will be saved automatically and appear in the Homer3 GUI simultaneously.  
-To exit the StimEditGUI click the EXIT button.
+
