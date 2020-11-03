@@ -4,7 +4,7 @@ To add a new stimulus mark, please follow these steps:
 (2)  Select the New condition button in the pop-up dialog, as shown below;
 <br></br>
 <br></br>
-<img src="images/GUI/AddMark_v02.png" width="800">
+<img src="images/GUI/AddMark_v02.png" width="700">
 <br></br>
 <br></br>
 (3)  Give a name to the new condition and click the OK button.  
@@ -16,31 +16,31 @@ To add a new stimulus mark, please follow these steps:
 (4)  The new stimulus mark will appear in the StimEditGUI with a different color (the red one as shown below).
 <br></br>
 <br></br>
-<img src="images/GUI/NewCondition_v02.PNG" width="800">
+<img src="images/GUI/NewCondition_v02.png" width="700">
 <br></br>
 <br></br>
 You can also check the data table of the new condition by selecting the new condition in the drop-down list, as shown in the following figures.
 <br></br>
 <br></br>
-<img src="images/GUI/NewCondition2_v02.png" width="800">
+<img src="images/GUI/NewCondition2_v02.png" width="700">
 <br></br>
 <br></br>
 <br></br>
 <br></br>
-<img src="images/GUI/NewCondition3_v02.png" width="800">
+<img src="images/GUI/NewCondition3_v02.png" width="700">
 <br></br>
 <br></br>
 
 You can also add multiple stimulus marks by typing multiple time points in the Add/Edit edit window. For example, we are adding stim marks time points every 25 seconds starting at t = 22s by typing 22:25:347, as shown in the following figures.
 <br></br>
 <br></br>
-<img src="images/GUI/MultiTimePoints_v02.png" width="800">
+<img src="images/GUI/MultiTimePoints_v02.png" width="700">
 <br></br>
 <br></br>
 
 <br></br>
 <br></br>
-<img src="images/GUI/MultiTimePoints2_v02.PNG" width="800">
+<img src="images/GUI/MultiTimePoints2_v02.PNG" width="700">
 <br></br>
 <br></br>
 
@@ -48,13 +48,13 @@ You can also add multiple stimulus marks by typing multiple time points in the A
 Existed stimulus marks can be modified by selecting the stimulus mark in the Stim Window. For example, if you wish to change the condition label of the first stimulus mark (at the 31.2 time point) to Condition 2, first select the stimulus mark by dragging the mouse cursor over or enter 31.2 in the Add/ Edit Stims edit box, then select the condition label 2, as shown below.
 <br></br>
 <br></br>
-<img src="images/GUI/EditMark_v02.png" width="800">
+<img src="images/GUI/EditMark_v02.png" width="700">
 <br></br>
 <br></br>
 After that, the first mark will turn to red in the Stim window. The record of this mark will be moved to the user data table of Condition 2.
 <br></br>
 <br></br>
-<img src="images/GUI/EditMark2_v02.png" width="800">
+<img src="images/GUI/EditMark2_v02.png" width="700">
 <br></br>
 <br></br>
 
