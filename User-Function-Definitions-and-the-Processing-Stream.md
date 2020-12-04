@@ -60,6 +60,8 @@ When users define their own inputs and outputs, they show up under “misc” by
 ### Parameters
 Not all arguments passed to the functions in the example above come from the processing stream inputs; namely, `ppf` in `hmrR_OD2Conc` and `trange` in hmrR_BlockAvg. These arguments are called parameters, which means they are defined by the user via the Edit Options dialog.
   
+![Screenshot of Homer's edit options GUI](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_edit_options_gui.png)
+
 Hovering over a parameter’s name in this GUI will display a tooltip which offers details about the parameter and the values it can take.
 Homer3 knows which arguments are parameters and what their default values should be because it is defined in the user function help string. 
  
