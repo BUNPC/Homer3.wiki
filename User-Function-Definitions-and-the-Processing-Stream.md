@@ -9,12 +9,14 @@ It is important to understand how the processing stream is executed in order to 
 
 In Homer3, analysis is carried out by a series of user functions that are each a part of a processing stream. When these functions are defined to have arguments and return values which share the same names, these variables are manipulated over the course of the processing stream’s execution, allowing multiple functions to generate the desired output in series.
 
-Thus, the names and formats of these input and output variables, which are defined by the Homer3 documentation and standards such as the SNIRF file specification, are critically important. A table of the most frequently used processing stream inputs, outputs, variables, and their formats is available here.
+Thus, the names and formats of these input and output variables, which are defined by the Homer3 documentation and standards such as the [SNIRF file specification](https://github.com/fNIRS/snirf/blob/master/snirf_specification.md), are critically important. A table of the most frequently used processing stream inputs, outputs, variables, and their formats is available here.
 
 A simple example:
 The following run level processing stream converts raw intensity to optical density, and then to concentration data. Then it calculates block averages of each signal following the stim marks:
+
 ![Screenshot of Homer3 GUI displaying the processing stream detailed below](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_procstream.png)
-Note that the OD2Conc function does not destroy its input, dod, which is still available for the block average even after being “converted” to dc.
+
+Note that the OD2Conc function does not destroy its input, `dod`, which is still available for the block average even after being “converted” to `dc`.
 
 # User Functions
 
@@ -29,7 +31,9 @@ Often, we would like to be able to use the same function with various sets of in
 Usage options are defined in the user function help string; see below.
 
 See the Usage Options for hmrR_BlockAvg:
+
 ![The usage options for each version of hmrR_BlockAvg](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_usage_options.png)
+
 There is a version of the function for use with concentration data and another for use with optical density, each with their own set of inputs and outputs. We can see the usage of each function in our processing stream by clicking on its name in the Current Processing Stream Window.
 At the most basic level, the processing stream is simply the execution of each function’s selected usage option, in order from top to bottom:
 
@@ -43,16 +47,18 @@ dc = hmrR_OD2Conc(dod, probe, ppf)
 The processing stream also manages the arguments to the functions and their return values. Each of these can be classified as an input, an output, or a parameter.
 
 ### Inputs and Outputs
-When the processing stream finishes running, dod, dc, and any other variables returned by the processing stream will be saved to disk within groupResults.mat. These are called processing stream outputs:
+When the processing stream finishes running, `dod`, `dc`, and any other variables returned by the processing stream will be saved to disk within groupResults.mat. These are called processing stream outputs:
+
 ![Processing stream outputs such as dod, dc, dodAvg, dcAvg, dodAvgStd, dcAvgAStd, dodSum2, dcSum2, tHRF, nTrials](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_outputs.png)
 
 Variables which Homer3 makes available before the processing stream has been run, such as stimulus marks, imported SNIRF data, and lists of channels and timepoints to be excluded or included in analysis, are called processing stream inputs:
+
 ![Processing stream inputs such as tIncMan, mlActMan, mlVis, acquired](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_inputs.png) 
 
 When users define their own inputs and outputs, they show up under “misc” by default.
 
 ### Parameters
-Not all arguments passed to the functions in the example above come from the processing stream inputs; namely, ppf in hmrR_OD2Conc and trange in hmrR_BlockAvg. These inputs are called parameters, which means they are defined by the user via the Edit Options dialog.
+Not all arguments passed to the functions in the example above come from the processing stream inputs; namely, `ppf` in `hmrR_OD2Conc` and `trange` in hmrR_BlockAvg. These inputs are called parameters, which means they are defined by the user via the Edit Options dialog.
   
 Hovering over a parameter’s name in this GUI will display a tooltip which offers details about the parameter and the values it can take.
 Homer3 knows which arguments are parameters and what their default values should be because it is defined in the user function help string. 
@@ -61,9 +67,13 @@ Homer3 knows which arguments are parameters and what their default values should
 
 User functions are more than just MATLAB functions: user function definitions include meta information such as documentation, the names of parameters and their default values and usage options. All this information is written in the user function help string, which is parsed by Homer3 when the function is imported into the registry.
 
+User functions must be the first function in their own .m file, and must be located in the Homer3\FuncRegistry\UserFunctions folder.
+
 ### The Help String
 The help string is broken into 7 parts. Each part is required.
+
 ![A screenshot of Homer3 displaying the help section detailed below](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_helpstring.png)
+
 The SYNTAX section of the help string should mirror the actual function which is defined in the .m file.
 ```matlab
 % SYNTAX:
@@ -88,7 +98,7 @@ The string in the DESCRIPTION section will appear as a tooltip when hovering ove
 
 All arguments to the function must be listed in the INPUT section, line by line. Function inputs must be made available by Homer3 before the processing stream is run or be an output of a previously run function or be defined as a parameter in the PARAMETERS section below. A colon should precede a short description of the input’s intended format. If the argument is a parameter, the description should detail the values the parameter can take and what behaviors these values correspond to. Note that these names are the names that will appear in various tool tips and GUI panels, but do not need to be the literal variable name if there are multiple usage options.
 ```matlab
-% INPUT:`
+% INPUT:
 % data: SNIRF.data container with the delta OD or delat concentration data
 % stim: SNIRF.stim container with the stimulus condition data
 % trange: defines the range for the block average [tPre tPost]
