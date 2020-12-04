@@ -58,7 +58,7 @@ When the processing stream finishes running, `dod`, `dc`, and any other variable
 When users define their own inputs and outputs, they show up under “misc” by default.
 
 ### Parameters
-Not all arguments passed to the functions in the example above come from the processing stream inputs; namely, `ppf` in `hmrR_OD2Conc` and `trange` in hmrR_BlockAvg. These inputs are called parameters, which means they are defined by the user via the Edit Options dialog.
+Not all arguments passed to the functions in the example above come from the processing stream inputs; namely, `ppf` in `hmrR_OD2Conc` and `trange` in hmrR_BlockAvg. These arguments are called parameters, which means they are defined by the user via the Edit Options dialog.
   
 Hovering over a parameter’s name in this GUI will display a tooltip which offers details about the parameter and the values it can take.
 Homer3 knows which arguments are parameters and what their default values should be because it is defined in the user function help string. 
