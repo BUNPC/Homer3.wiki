@@ -6,7 +6,7 @@ Note: Many user functions take the output of other user functions as their input
 
 | Name  | Format |
 | ------------- | ------------- |
-| data  | [https://github.com/fNIRS/snirf/blob/master/snirf_specification.md#nirsidataj](data structure defined by the SNIRF file specification) |
+| data  | [data structure defined by the SNIRF file specification](https://github.com/fNIRS/snirf/blob/master/snirf_specification.md#nirsidataj) |
 | stim  | [stim structure defined by the SNIRF file specification](https://github.com/fNIRS/snirf/blob/master/snirf_specification.md#nirsistimj)  |
 | probe  | [probe structure defined by the SIRF file specification](https://github.com/fNIRS/snirf/blob/master/snirf_specification.md#nirsiprobe) |
 | tIncMan  | Cell array of 1D logical arrays. Each cell represents a data block, the array must consist of 1s and 0s and be equal in length to the time series data in the data block. 1s denote included time points, 0s denote excluded time points. |
