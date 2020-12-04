@@ -16,8 +16,6 @@ The following run level processing stream converts raw intensity to optical dens
 
 ![Screenshot of Homer3 GUI displaying the processing stream detailed below](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_procstream.png)
 
-Note that the OD2Conc function does not destroy its input, `dod`, which is still available for the block average even after being “converted” to `dc`.
-
 # User Functions
 
 User functions are the building blocks of a processing stream. Each function should carry out a modular bit of analysis on a type of fNIRS data or its derivatives. User functions exist for filtering signals, pruning data or stims based on quality metrics, and carrying out sophisticated statistical analyses.
@@ -43,6 +41,7 @@ dc = hmrR_OD2Conc(dod, probe, ppf)
 [dcAvg, dcAvgStd, nTrials, dcSum2] = hmrR_BlockAvg(dc, stim, trange)
 [dodAvg, dodAvgStd, nTrials, dodSum2] = hmrR_BlockAvg(dod, stim, trange)
 ```
+Note that the OD2Conc function does not destroy its input, `dod`, which is still available for the block average even after being “converted” to `dc`.
 
 The processing stream also manages the arguments to the functions and their return values. Each of these can be classified as an input, an output, or a parameter.
 
