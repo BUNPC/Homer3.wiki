@@ -46,13 +46,14 @@ Note that the OD2Conc function does not destroy its input, `dod`, which is still
 The processing stream also manages the arguments to the functions and their return values. Each of these can be classified as an input, an output, or a parameter.
 
 ### Inputs and Outputs
-When the processing stream finishes running, `dod`, `dc`, and any other variables returned by the processing stream will be saved to disk within groupResults.mat. These are called processing stream outputs:
-
-![Processing stream outputs such as dod, dc, dodAvg, dcAvg, dodAvgStd, dcAvgAStd, dodSum2, dcSum2, tHRF, nTrials](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_outputs.png)
 
 Variables which Homer3 makes available before the processing stream has been run, such as stimulus marks, imported SNIRF data, and lists of channels and timepoints to be excluded or included in analysis, are called processing stream inputs:
 
 ![Processing stream inputs such as tIncMan, mlActMan, mlVis, acquired](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_inputs.png) 
+
+When the processing stream finishes running, `dod`, `dc`, and any other variables returned by the processing stream will be saved to disk within groupResults.mat. These are called processing stream outputs:
+
+![Processing stream outputs such as dod, dc, dodAvg, dcAvg, dodAvgStd, dcAvgAStd, dodSum2, dcSum2, tHRF, nTrials](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_outputs.png)
 
 When users define their own inputs and outputs, they show up under “misc” by default.
 
