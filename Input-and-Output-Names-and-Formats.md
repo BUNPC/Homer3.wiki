@@ -13,6 +13,8 @@ Note: Many user functions take the output of other user functions as their input
 | mlActMan | Cell array of 1D logical arrays. Each cell represents a data block, the array must consist of 1s and 0s and be equal in length to the number of channels in the data block. 1s denote included channels, 0s denote excluded channels. |
 
 ## Outputs
+| Name  | Format |
+| ------------- | ------------- |
 | dod  | Content Cell  |
 | dc  | Content Cell  |
 | dodAvg | Content Cell  |
