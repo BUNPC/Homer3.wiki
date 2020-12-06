@@ -2,6 +2,8 @@ Homer3 provides multiple functions that could be directly used to build processi
 
 These functions can also be used without Homer3 GUI. Please follow [this instruction](https://github.com/BUNPC/Homer3/wiki/Using-homer-functions-offline) for more details.
 
+For details about user functions and the processing stream and guidance on writing custom user functions, see [this page](https://github.com/BUNPC/Homer3/wiki/User-Function-Definitions-and-the-Processing-Stream).
+
 ### Run Level Functions (Homer3)
 1. [hmrR_BandpassFilt](https://github.com/BUNPC/Homer3/wiki/hmrR_BandpassFilt)
 2. [hmrR_BlockAvg](https://github.com/BUNPC/Homer3/wiki/hmrR_BlockAvg)
