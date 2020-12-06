@@ -69,7 +69,7 @@ Homer3 knows which arguments are parameters and what their default values should
 
 User functions are more than just MATLAB functions: user function definitions include meta information such as documentation, the names of parameters and their default values and usage options. All this information is written in the user function help string, which is parsed by Homer3 when the function is imported into the registry.
 
-User functions must be the first function in their own .m file, and must be located in the Homer3\FuncRegistry\UserFunctions folder.
+User functions must be the first function in their own .m file, and must be located in the Homer3\FuncRegistry\UserFunctions folder, or a subfolder of this directory.
 
 ### The Help String
 The help string is broken into 7 parts. Each part is required.
