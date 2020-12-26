@@ -1,3 +1,15 @@
+If Homer3 is in your path then you can easily load a SNIRF file using
+
+`snirf = SnirfLoad( filenm );`
+
+Likewise, you can save your snirf object using
+
+`SnirfSave( filenm, snirf );`
+
+See below for more details about the snirf object class.
+
+***
+
 [The .snirf format](https://github.com/fNIRS/snirf) is new to Homer3, replacing the .nirs format. It is a universal HDF5-based file format for storing and sharing NIRS data independently of any specific application-specific file format such as MATLAB.  
 
 When loading .nirs files into Homer3 for the first time, Homer3 will automatically convert the .nirs format files to the equivalent .snirf files and store the generated .snirf file in the same folder.
