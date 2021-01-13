@@ -31,4 +31,4 @@ Identifies motion artifacts in an input data matrix d. If any active data channe
 * AMPthresh: 5.00
 
 **Prerequisites** :
-* dod = hmrR_Intensity2OD( intensity )
+* Intensity_to_Delta_OD: dod = hmrR_Intensity2OD( intensity )
