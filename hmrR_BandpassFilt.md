@@ -22,5 +22,5 @@
 * hpf: [0.010]  
 * lpf: [0.500]
 
-**Prerequisites**:
+**Prerequisites** :
 * dod = hmrR_Intensity2OD( intensity )
