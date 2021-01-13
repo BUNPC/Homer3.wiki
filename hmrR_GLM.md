@@ -62,4 +62,4 @@ idxBasis=4 - [p q T] applied to both HbO and HbR or [p1 q1 T1 p2 q2 T2] where th
 * flagMotionCorrect: 0
 
 **Prerequisites** :
-* dc = hmrR_OD2Conc( dod, probe, ppf )
+* Delta_OD_to_Conc: dc = hmrR_OD2Conc( dod, probe, ppf )
