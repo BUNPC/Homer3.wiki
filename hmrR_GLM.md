@@ -60,3 +60,6 @@ idxBasis=4 - [p q T] applied to both HbO and HbR or [p1 q1 T1 p2 q2 T2] where th
 * flagSSmethod: 1
 * driftOrder: 3
 * flagMotionCorrect: 0
+
+**Prerequisites** :
+* dc = hmrR_OD2Conc( dod, probe, ppf )
