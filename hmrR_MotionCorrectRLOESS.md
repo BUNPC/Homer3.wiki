@@ -18,3 +18,6 @@ data_dod = hmrR_MotionCorrectRLOESS(data_dod, span, turnon)
 **Default Parameters** :  
 * span: 0.02  
 * turnon: 1
+
+**Prerequisites** :
+* Intensity_to_Delta_OD: dod = hmrR_Intensity2OD( intensity )
