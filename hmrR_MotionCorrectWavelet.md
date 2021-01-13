@@ -22,3 +22,6 @@ Perform a wavelet transformation of the dod data and computes the distribution o
 **Default Parameters** :
 * iqr=1.50
 * turnon=1
+
+**Prerequisites** :
+* Intensity_to_Delta_OD: dod = hmrR_Intensity2OD( intensity )
