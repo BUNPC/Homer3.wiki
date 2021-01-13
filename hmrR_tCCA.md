@@ -55,5 +55,6 @@ Default: 0.3.  If corrThresh is set to an integer>1, a fixed number of tCCA regr
 **tResting**: Window in seconds [start stop] to be used in the resting state run for tCCA training. We recommend setting the start time to at least a few seconds after the begin of the resting state run to make sure all signals are settled and no major artifacts are present. For better statistical performance, the window should not be shorter than 60s.  
 Default: [30 210]  (180s).
 
-
-
+**Prerequisites** :
+* Delta_OD_to_Conc: dc = hmrR_OD2Conc( dod, probe, ppf )
+* Intensity_to_Delta_OD: dod = hmrR_Intensity2OD( intensity )
