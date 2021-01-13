@@ -24,3 +24,6 @@ Perform a cubic spline correction of the motion artifacts identified in tIncCh. 
 * p=0.99
 * FrameSize_sec=10
 * turnon=1
+
+**Prerequisites** :
+* Intensity_to_Delta_OD: dod = hmrR_Intensity2OD( intensity )
