@@ -37,3 +37,6 @@ Identified motion artifacts in an input data matrix d. If any active data channe
 * nSV: 0.97 
 * maxIter: 5 
 * turnon: 1
+
+**Prerequisites** :
+* Intensity_to_Delta_OD: dod = hmrR_Intensity2OD( intensity )
