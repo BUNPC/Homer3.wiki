@@ -23,3 +23,6 @@ Perform a cubic spline correction of the motion artifacts identified in tIncCh. 
 **Default Parameters** :
 * p=0.99
 * turnon=1
+
+**Prerequisites** :
+* Motion_Artifact_By_Channel: [tIncAuto, tIncAutoCh] = hmrR_MotionArtifactByChannel(dod, probe, mlActMan, tIncMan, tMotion, tMask, STDEVthresh, AMPthresh)
