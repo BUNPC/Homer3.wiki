@@ -23,4 +23,4 @@
 * lpf: [0.500]
 
 **Prerequisites** :
-* dod = hmrR_Intensity2OD( intensity )
+* Intensity_to_Delta_OD: dod = hmrR_Intensity2OD( intensity )
