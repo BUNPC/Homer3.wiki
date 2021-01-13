@@ -23,3 +23,6 @@ Excludes stims that fall within the time points identified as motion artifacts f
 
 **Default Parameters** :
 * tRange: [-5.0, 10.0]
+
+**Prerequisites** :
+* Motion_Artifact: tIncAuto = hmrR_MotionArtifact(dod, probe, mlActMan, tIncMan, tMotion, tMask, STDEVthresh, AMPthresh), Motion_Artifact_By_Channel: [tIncAuto, tIncAutoCh] = hmrR_MotionArtifactByChannel(dod, probe, mlActMan, tIncMan, tMotion, tMask, STDEVthresh, AMPthresh)
