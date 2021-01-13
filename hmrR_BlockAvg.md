@@ -28,5 +28,4 @@ Calculate the block average given the stimulation conditions in s over the time 
 * trange: [-2.0, 20.0]
 
 **Prerequisites** :
-* dc = hmrR_OD2Conc( dod, probe, ppf ) 
-* dod = hmrR_Intensity2OD( intensity )
+* Delta_OD_to_Conc: dc = hmrR_OD2Conc( dod, probe, ppf ) 
