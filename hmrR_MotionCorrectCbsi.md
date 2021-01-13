@@ -20,3 +20,6 @@ Perform a correlation-based signal improvement of the concentration changes in o
 
 **Default Parameters** :  
 * turnon: 1
+
+**Prerequisites** :
+* Delta_OD_to_Conc: dc = hmrR_OD2Conc( dod, probe, ppf )
