@@ -24,3 +24,6 @@ This function uses PCA to filter only the segments of data identified as a motio
 
 **Default Parameters** :  
 * nSV: 0.0
+
+**Prerequisites** :
+* dod = hmrR_Intensity2OD( intensity )
