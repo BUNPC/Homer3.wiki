@@ -28,3 +28,6 @@ Identifies motion artifacts in an input data matrix d. If any active data channe
 * tMask: 1.0  
 * STDEVthresh: 50.0  
 * AMPthresh: 5.0
+
+**Prerequisites** : 
+* dod = hmrR_Intensity2OD( intensity ), mlActAuto = hmrR_PruneChannels(data, probe, mlActMan, tIncMan, dRange, SNRthresh, SDrange, reset)
