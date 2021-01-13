@@ -22,3 +22,6 @@ To approximate the partial volume effect of a small localized absorption change 
 
 **Default Parameters** :  
 * ppf: [1.0, 1.0]
+
+**Prerequisites** :
+* Intensity_to_Delta_OD: dod = hmrR_Intensity2OD( intensity )
