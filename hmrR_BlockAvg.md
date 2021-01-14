@@ -29,6 +29,6 @@ Calculate the block average given the stimulation conditions in s over the time 
 
 **Prerequisites** :
 * For the Block_Average_on_Concentration_Data Usage Option,
-- use Delta_OD_to_Conc: dc = hmrR_OD2Conc( dod, probe, ppf )
+- - use Delta_OD_to_Conc: dc = hmrR_OD2Conc( dod, probe, ppf )
 * For the Block_Average_on_Delta_OD_Data Usage Option,
         use Intensity_to_Delta_OD: dod = hmrR_Intensity2OD( intensity )
