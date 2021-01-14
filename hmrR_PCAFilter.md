@@ -19,7 +19,7 @@ Perform a PCA filter on the data matrix y.
 * nSV: Cell array for each data block with the number of components filtered from the data.  
 
 **Usage Options** :
-* PCA_Filter_Delta_OD:[dod, svs, nSV] = hmrR_PCAFilter( dod, mlActAuto, tIncAuto, nSV)
+* PCA_Filter_Delta_OD: [dod, svs, nSV] = hmrR_PCAFilter( dod, mlActAuto, tIncAuto, nSV)
 * PCA_Filter_Concentration_Data: [dc, svs, nSV]  = hmrR_PCAFilter( dc, mlActAuto, tIncAuto, nSV)  
 
 **Default Parameters** :  
