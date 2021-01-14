@@ -30,4 +30,4 @@ Identifies motion artifacts in an input data matrix d. If any active data channe
 * AMPthresh: 5.0
 
 **Prerequisites** : 
-* Intensity_to_Delta_OD: dod = hmrR_Intensity2OD( intensity ), Prune_Channels: mlActAuto = hmrR_PruneChannels(data, probe, mlActMan, tIncMan, dRange, SNRthresh, SDrange, reset)
+* Intensity_to_Delta_OD: dod = hmrR_Intensity2OD( intensity ) OR Prune_Channels: mlActAuto = hmrR_PruneChannels(data, probe, mlActMan, tIncMan, dRange, SNRthresh, SDrange, reset)
