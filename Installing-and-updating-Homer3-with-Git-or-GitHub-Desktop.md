@@ -14,9 +14,9 @@ Homer3 can now be [run](https://github.com/BUNPC/Homer3/wiki/Download-and-Instal
 
 1. Open Terminal (MacOS) or Command Prompt (Windows) and navigate to Homer3's installation directory.
 
-2. Run `git reset --hard HEAD`. This will erase any changes you have made to Homer3's files so be careful! Files you have added to the application such as user functions will not be affected.
+2. Run `git fetch origin master`. 
 
-3. Run `git pull`.
+3. Run `git reset --hard FETCH_HEAD`. This will erase any changes you have made to Homer3's files so be careful! Files you have added to the application such as user functions will not be affected.
 
 # Managing your Homer3 source installation with GitHub Desktop
 
