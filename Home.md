@@ -1,6 +1,6 @@
 ## Quick links
 [Download and Install Homer3](https://github.com/BUNPC/Homer3/wiki/Download-and-Installation)
-[Update your Homer3 source code](https://github.com/BUNPC/Homer3/wiki/Installing-and-updating-Homer3-with-Git-or-GitHub-Desktop)
+[Update your Homer3 installation](https://github.com/BUNPC/Homer3/wiki/Installing-and-updating-Homer3-with-Git-or-GitHub-Desktop)
 
 ## Overview
 Homer3 is a Matlab application used for analyzing fNIRS data to obtain estimates and maps of brain activation. It is a continuation of the work on the well-established HOMER2 software which itself evolved since the early 1990s, first as the Photon Migration Imaging toolbox, then HOMER (circa 2002), and then HOMER2 (circa 2009). While it's purpose, functionality and graphical user interface (GUI) are similar to those applications it adds several important advancements and features:  
