@@ -1,5 +1,6 @@
 ## Quick links
 [Download and Install Homer3](https://github.com/BUNPC/Homer3/wiki/Download-and-Installation)
+
 [Update your Homer3 installation](https://github.com/BUNPC/Homer3/wiki/Installing-and-updating-Homer3-with-Git-or-GitHub-Desktop)
 
 ## Overview
