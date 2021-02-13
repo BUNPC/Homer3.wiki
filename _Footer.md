@@ -1,0 +1,1 @@
+Join the Homer3 community on [openfnirs.org](https://openfnirs.org/community/homer3-forum/)!
