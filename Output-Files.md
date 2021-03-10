@@ -15,6 +15,8 @@ groupResults.mat contains the entire data tree, an array of group objects (and t
 ## Accessing data in groupResults.mat file
 If you wish to work with groupResults.mat file standalone (outside of Homer3), an easy way to load the data is to use the Load() method belonging to all the data tree classes. NOTE that you only need to use this method to access data when the storage scheme in groupResults.mat is distributed - this is the default in Homer3 as set in the AppConfig.cfg file.  
 
+See [this page](https://github.com/BUNPC/Homer3/wiki/Input-and-Output-Names-and-Formats) for detailed descriptions of Homer3's output variables.
+
 Here are two examples of how data is accessed in groupResults.mat:  
 **Example 1. To access run-level data**  
 After loading groupResults.mat in Matlab command window, if you want to look at the data in the **run02 of subject03**, you would access the derived data this way:
