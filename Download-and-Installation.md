@@ -2,9 +2,9 @@
 
 Homer3 is open-source MATLAB software and can easily be run from source with the MATLAB application.
 
-The [latest Homer3 release](https://github.com/BUNPC/Homer3/releases) provides source code in a zip file.
+The [latest Homer3 release](https://github.com/BUNPC/Homer3/releases/latest) provides source code in a zip file.
 
-Alternatively, go to [Homer3 home page](https://github.com/BUNPC/Homer3) and [Download the Homer3 repository using git](https://github.com/BUNPC/Homer3/wiki/Installing-and-updating-Homer3-with-Git-or-GitHub-Desktop), or by click the green "Clone or download" button on right. Then click "Download ZIP" right below the green button. Once you have downloaded the zip file, unzip it. 
+Alternatively, go to [Homer3 home page](https://github.com/BUNPC/Homer3) and [Download the Homer3 repository using git](https://github.com/BUNPC/Homer3/wiki/Installing-and-updating-Homer3-with-Git-or-GitHub-Desktopb), or by click the green "Clone or download" button on right. Then click "Download ZIP" right below the green button. Once you have downloaded the zip file, unzip it. 
 
 Open MATLAB and in the command window, change the current folder to the Homer3 root folder that you downloaded. In the command window, type
 
@@ -28,14 +28,14 @@ Homer3 can be used via the MATLAB Runtime Environment if you do not own a MATLAB
 
 ### Windows:
 * Download and install the 64-bit MATLAB Runtime R2017b (9.3) for Windows from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html). Other versions of the MATLAB Runtime will not work!
-* Download the latest [Homer3 release](https://github.com/BUNPC/Homer3/releases) from GitHub. Be sure to download the .zip file that matches your platform!
+* Download the latest [Homer3 release](https://github.com/BUNPC/Homer3/releases/latest) from GitHub. Be sure to download the .zip file that matches your platform!
 * Navigate to the homer3_install folder you have just downloaded and unzipped. 
 * Double click on the file setup.bat. This should start the installation process. When it finishes you should see a Homer3 icon on your Desktop.
 * You can now execute Homer3 by double clicking the Homer3 icon on the desktop.
 
 ### Mac:
 * Download and install the 64-bit MATLAB Runtime R2017b (9.3) for Mac from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html). Other versions of the MATLAB Runtime will not work!
-* Download the latest [Homer3 release](https://github.com/BUNPC/Homer3/releases) from GitHub. Be sure to download the .zip file that matches your platform!
+* Download the latest [Homer3 release](https://github.com/BUNPC/Homer3/releases/latest) from GitHub. Be sure to download the .zip file that matches your platform!
 * In Finder, navigate to the homer3_install folder you have just downloaded and unzipped. 
 * Double click on the file setup.bat. This should start the installation process. When it finishes you should see a Homer3 icon on your Desktop.
 * You can now execute Homer3 by double clicking the Homer3 icon on the desktop.
