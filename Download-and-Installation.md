@@ -2,7 +2,9 @@
 
 Homer3 is open-source MATLAB software and can easily be run from source with the MATLAB application.
 
-[Download the Homer3 repository using git](https://github.com/BUNPC/Homer3/wiki/Installing-and-updating-Homer3-with-Git-or-GitHub-Desktop). Alternatively, go to [Homer3 home page](https://github.com/BUNPC/Homer3) and click the green "Clone or download" button on right. Then click "Download ZIP" right below the green button. Once you have downloaded the zip file, unzip it. 
+The [latest Homer3 release]([Download the Homer3 repository using git](https://github.com/BUNPC/Homer3/wiki/Installing-and-updating-Homer3-with-Git-or-GitHub-Desktop).) provides source code in a zip file.
+
+Alternatively, go to [Homer3 home page](https://github.com/BUNPC/Homer3) and [Download the Homer3 repository using git](https://github.com/BUNPC/Homer3/wiki/Installing-and-updating-Homer3-with-Git-or-GitHub-Desktop), or by click the green "Clone or download" button on right. Then click "Download ZIP" right below the green button. Once you have downloaded the zip file, unzip it. 
 
 Open MATLAB and in the command window, change the current folder to the Homer3 root folder that you downloaded. In the command window, type
 
