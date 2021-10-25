@@ -13,4 +13,6 @@ Repeat this for any submodules you intend to contribute to, i.e.
 `git config  --file=.gitmodules  submodule.DataTree.url    https://github.com/sstucker/DataTree`
 `git config  --file=.gitmodules  submodule.Utils.url    https://github.com/sstucker/Utils`
 
+After changing the .gitmodules files, call 'git submodule sync'
+
 These submodules must be updated, committed to, branched, and otherwise managed like standalone Git repositories.
