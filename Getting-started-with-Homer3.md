@@ -15,7 +15,7 @@ This will add the Homer3 functions to the PATH of your MATLAB instance. This nee
 To launch the Homer3 GUI, run
 
 ```matlab
-setpaths
+Homer3;
 ```
 
 Next, navigate to a subject folder and select to open it. 
