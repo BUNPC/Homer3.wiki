@@ -37,7 +37,7 @@ Homer3 can be used via the MATLAB Runtime Environment if you do not own a MATLAB
 
 ### Mac:
 Modern MacOS security features may prevent you from running the Homer3 installation executable. To circumvent them:
-* Open Terminal and execute the following
+* Open Terminal and execute the following command:
 ```bash
 sudo spctl --master-disable
 ```
