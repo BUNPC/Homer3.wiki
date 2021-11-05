@@ -1,6 +1,6 @@
 ## Installing and running Homer3 from source in MATLAB
 
-Homer3 is open source MATLAB software and can easily be run from source with an installation of the MATLAB interpreter. The recommended MATLAB version is R2020b (9.9). 
+Homer3 is open source MATLAB software and can easily be run from source with an installation of the MATLAB interpreter. The recommended MATLAB version is R2017b (9.3). 
 
 [**Download the latest Homer3 release from GitHub**](https://github.com/BUNPC/Homer3/releases/latest)
 
