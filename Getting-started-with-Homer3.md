@@ -42,7 +42,7 @@ Modern MacOS security features may prevent you from running the Homer3 installat
 sudo spctl --master-disable
 ```
 * Open System Preferences and navigate to System & Privacy / General
-* Click the lock symbol at the bottom of the dialog and then select "Anywhere."
+* Click the lock symbol at the bottom of the dialog and enter administrator password, then select "Anywhere" option at the bottom of the dialog.
 
 You will need administrator privileges on the Mac you are using to do this. If you cannot get them, you will need to run Homer3 from source in MATLAB or install it via a Windows virtual machine.
 
