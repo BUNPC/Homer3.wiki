@@ -48,8 +48,8 @@ You will need administrator privileges on the Mac you are using to do this. If y
 
 To install and run Homer3:
 
-* Download and install the 64-bit MATLAB Runtime R2020b (9.9) for Mac from the [MathWorks website](https://www.mathworks.com/products/compiler/matlab-runtime.html). Other versions of the MATLAB Runtime will not work!
-* Download the latest [Homer3 release](https://github.com/BUNPC/Homer3/releases/latest) from GitHub. Be sure to download the .zip file that matches your platform! It will be titled `homer3_install_<version>_mac_R2020b.zip`.
+* Download and install the 64-bit MATLAB Runtime R2017b (9.3) for Mac from the [MathWorks website](https://www.mathworks.com/products/compiler/matlab-runtime.html). Other versions of the MATLAB Runtime will not work!
+* Download the latest [Homer3 release](https://github.com/BUNPC/Homer3/releases/latest) from GitHub. Be sure to download the .zip file that matches your platform! It will be titled `homer3_install_<version>_mac_R2017b.zip`.
 * In Finder, navigate to the homer3_install folder you have just downloaded and unzipped. 
 * Double click on the file `setup.command`. This should start the installation process. When it finishes you should see a Homer3 icon on your Desktop.
 * You can now execute Homer3 by double clicking the Homer3 icon on the desktop.
