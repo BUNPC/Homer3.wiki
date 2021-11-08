@@ -25,7 +25,7 @@ You will need administrator privileges on the Mac you are using to do this. If y
 ## Installing and running Homer3 from source in MATLAB:
 Homer3 is open-source MATLAB software and can easily be run from source with the MATLAB application. It is highly recommended that you use MATLAB version R2017b because some Homer3 display features do not work as well in later MATLAB version. 
 * Download the latest Homer3 source release, **homer3_install_v1_33_0_src.zip** [Homer3 release](https://github.com/BUNPC/Homer3/releases). 
-* Use a folder navigation tool, such as File Explorer (Windows) or Finder (MAC), to navigate to the folder containing the downloaded zip file. Unzip it.
+* Use a folder navigation tool, such as File Explorer (Windows) or Finder (MAC), to navigate to the folder containing the downloaded zip dirctory. Unzip it.
 * Open MATLAB and in the Command Window or Current Folder window change the current folder to the AtlasViewer root folder in the unzipped directory. Then in the Command Window, type
 
 <pre> >> setpaths</pre>
