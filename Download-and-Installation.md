@@ -30,7 +30,7 @@ Homer3 is open-source MATLAB software and can easily be run from source with the
 
 <pre> >> setpaths</pre>
 
-This will set all the required Matlab search paths for Homer3.   NOTE: This step is required once for in a single MATLAB session.
+This will set all the required Matlab search paths for Homer3.    NOTE: This step is required only once for in a single MATLAB session.
 
 At this point you should be ready to start Homer3 from the MATLAB command window by running 
 <pre> >> Homer3</pre>
