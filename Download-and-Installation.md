@@ -17,7 +17,7 @@ sudo spctl --master-disable
 You will need administrator privileges on the Mac you are using to do this. If you cannot get them, you will need to run Homer3 from source in MATLAB or install it via a Windows virtual machine.
 
 * Download and install the 64-bit MATLAB Runtime R2017b (9.3) for Mac from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html). Other versions of the MATLAB Runtime environment are not supported!
-* Download the latest release for Windows, **homer3_install_v1_33_0_mac_R2017b.zip** [Homer3 release](https://github.com/BUNPC/Homer3/releases) release from GitHub. 
+* Download the latest release for Mac, **homer3_install_v1_33_0_mac_R2017b.zip** [Homer3 release](https://github.com/BUNPC/Homer3/releases) release from GitHub. 
 * In Finder, navigate to folder containing the downloaded zip file and double click on it to unzip it.
 * Go into the newly unzipped homer3_install folder and **double click on the file setup.command** (DO NOT click on setup with the matlab icon). This should start the installation process. When it finishes you should see an Homer3 icon on your Desktop.
 * You can now execute the Homer3 by double-clicking the Homer3.command shortcut on the Desktop.
