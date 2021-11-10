@@ -1,13 +1,13 @@
 
-After processing fNIRS datasets with Homer3, groupResults.mat file will be generated automatically. Here is an example based on the group file structure below which shows how to access data in the groupResults.mat file.  
+After processing fNIRS datasets with Homer3, a homerOutput folder will be generated automatically. The folder homerOutput contains a groupResults.mat file and a .mat file for each group, subject, and run. Here is an example based on the group file structure below which shows how to access data in the groupResults.mat file.
 
-In this instruction, .nirs files are stored in the Group01 folder and organized in this way :
+In this instruction, .snirf files are stored in the Group01 folder and organized in this way :
 <br></br>
 <br></br>
 <img src="images/OutputFiles/groupfolder01.PNG" width="200">
 <br></br>
 <br></br>
-NOTE：Any directory that contains one or more files with the .nirs extension is considered by Homer3 to be a group, organized into sub-groups called sessions or subjects. Subject level analysis is the average of runs for that subject.  
+NOTE：Any directory that contains one or more files with the .snirf extension is considered by Homer3 to be a group, organized into sub-groups called sessions or subjects. Subject level analysis is the average of runs for that subject.  
 More details about directory structure and data file organization can be found from [here](https://github.com/BUNPC/Homer3/wiki/Directory-structure-and-data-file-organization).
 
 groupResults.mat contains the entire data tree, an array of group objects (and their subject and run objects), BUT with empty procStream.output. In the groupResults.mat file, the run elements in the data tree have empty acquired data fields, in addition to the procStream.output. When the current element in Homer3 MainGUI is a run, procStream.output is loaded from the corresponding .mat file AND acquired data is loaded from the corresponding acquisition file.
@@ -19,7 +19,7 @@ See [this page](https://github.com/BUNPC/Homer3/wiki/Input-and-Output-Names-and-
 
 Here are two examples of how data is accessed in groupResults.mat:  
 **Example 1. To access run-level data**  
-After loading groupResults.mat in Matlab command window, if you want to look at the data in the **run02 of subject03**, you would access the derived data this way:
+After loading groupResults.mat in MATLAB command window, if you want to look at the data in the **run02 of subject03**, you would access the derived data this way:
 >> load groupResults.mat  
 >> group(1).subjs(3).runs(2).Load  
 >> group(1).subjs(3).runs(2).procStream.output
@@ -32,7 +32,7 @@ After loading groupResults.mat in Matlab command window, if you want to look at 
 You could also access the acquired data this way:
 >> load groupResults.mat  
 >> group(1).subjs(3).runs(2).Load  
->> group(1).subjs(3).runs(2).procStream.acquired
+>> group(1).subjs(3).runs(2).acquired
 <br></br>
 <br></br>
 <img src="images/OutputFiles/example01b.PNG" width="800">
@@ -40,7 +40,7 @@ You could also access the acquired data this way:
 <br></br>
 
 **Example 2. To access subject-level data**  
-After loading the groupResults.mat in Matlab command window, you could look at the derived data in subject #3 by typing this:
+After loading the groupResults.mat in MATLAB command window, you could look at the derived data in subject #3 by typing this:
 >> group(1).subjs(3).Load  
 >> group(1).subjs(3).procStream.output
 <br></br>
@@ -54,7 +54,7 @@ If you want to extract HRF results from the groupResults.mat file, you could con
 Alternatively, if all you want to look at is the procStream.output for a specific run, subject or group, you can simply load the .mat file that corresponds to the processing element of interest.  
 Here are five more examples based on the group file structure above which show how to use both methods to extract HRF results:  
 
-NOTE: the Load() function used in method 1 of each example, itself calls two more class functions: LoadDerived() and LoadAcquired() loading both acquired and derived data automatically. In each example, Load() could be replaced by one of those other two functions depending on which of the data you are interested in. To make it simple, the following examples load both acquired and derived data with the more general Load().  
+NOTE: the Load() function used in method 1 of each example, itself calls two more class functions: LoadDerivedData() and LoadAcquiredData() loading both acquired and derived data automatically. In each example, Load() could be replaced by one of those other two functions depending on which of the data you are interested in. To make it simple, the following examples load both acquired and derived data with the more general Load().  
 
 **Example 1. To view d (raw data) of a specific run (run #2 of Subject #3)** 
 * **Method 1**:
