@@ -117,6 +117,7 @@ NOTE: the Load() function used in method 1 of each example, itself calls two mor
 ## Extracting beta values from groupResults.mat file
 **Example 1.  
 >> group.subjs(1).runs(1).Load();
+
 >> group.subjs(1).runs(1).procStream.output.misc;
 
 `struct with fields:
