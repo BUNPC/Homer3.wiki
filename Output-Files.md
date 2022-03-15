@@ -113,3 +113,19 @@ NOTE: the Load() function used in method 1 of each example, itself calls two mor
 >> load Group01.mat  
 >> dcAvg = output.dcAvg.GetDataTimeSeries('reshape');  
 >> tHRF = output.dcAvg.GetTime();
+
+## Extracting beta values from groupResults.mat file
+**Example 1.  
+>> group.subjs(1).runs(1).Load();
+>> group.subjs(1).runs(1).procStream.output.misc
+
+`ans = 
+
+  struct with fields:
+
+    mlActAuto: {[112×1 double]}
+        dcNew: [1×1 DataClass]
+      dcResid: [1×1 DataClass]
+         beta: {[21×2×56 double]}
+            R: {[56×3 double]}
+     hmrstats: [1×1 struct]`
