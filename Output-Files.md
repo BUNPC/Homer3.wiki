@@ -21,8 +21,8 @@ Here are two examples of how data is accessed in groupResults.mat:
 **Example 1. To access run-level data**  
 After loading groupResults.mat in MATLAB command window, if you want to look at the data in the **run02 of subject03**, you would access the derived data this way:
 >> load groupResults.mat  
->> group(1).subjs(3).runs(2).Load  
->> group(1).subjs(3).runs(2).procStream.output
+>> group(1).subjs(3).sess(1).runs(2).Load  
+>> group(1).subjs(3).sess(1).runs(2).procStream.output
 <br></br>
 <br></br>
 <img src="images/OutputFiles/example01a.PNG" width="400">
@@ -59,8 +59,8 @@ NOTE: the Load() function used in method 1 of each example, itself calls two mor
 **Example 1. To view d (raw data) of a specific run (run #2 of Subject #3)** 
 * **Method 1**:
 >> load groupResults.mat  
->> group.subjs(3).runs(2).Load();  
->> d = group.subjs(3).runs(2).acquired.data.GetDataTimeSeries();
+>> group.subjs(3).sess(1).runs(2).Load();  
+>> d = group.subjs(3).sess(1).runs(2).acquired.data.GetDataTimeSeries();
 
 * **Method 2**:
 >> snirf = SnirfClass('subj03_run02.snirf');  
@@ -69,9 +69,9 @@ NOTE: the Load() function used in method 1 of each example, itself calls two mor
 **Example 2. To view dc (delta concentration) and t (time points) of a specific run (run #2 of Subject #3)** 
 * **Method 1**:
 >> load groupResults.mat  
->> group.subjs(3).runs(2).Load();  
->> dc = group.subjs(3).runs(2).procStream.output.dc.GetDataTimeSeries('reshape');  
->> t = group.subjs(3).runs(2).procStream.output.dc.GetTime();
+>> group.subjs(3).sess(1).runs(2).Load();  
+>> dc = group.subjs(3).sess(1).runs(2).procStream.output.dc.GetDataTimeSeries('reshape');  
+>> t = group.subjs(3).sess(1).runs(2).procStream.output.dc.GetTime();
 
 * **Method 2**:
 >> load subj03_run02.mat  
@@ -81,9 +81,9 @@ NOTE: the Load() function used in method 1 of each example, itself calls two mor
 **Example 3. To view HRF (dcAvg) and tHRF of a specific run (run #2 of Subject #3)** 
 * **Method 1**:
 >> load groupResults.mat  
->> group.subjs(3).runs(2).Load();  
->> dcAvg = group.subjs(3).runs(2). procStream.output.dcAvg.GetDataTimeSeries('reshape');  
->> tHRF = group.subjs(3).runs(2). procStream.output.dcAvg.GetTime();
+>> group.subjs(3).sess(1).runs(2).Load();  
+>> dcAvg = group.subjs(3).sess(1).runs(2). procStream.output.dcAvg.GetDataTimeSeries('reshape');  
+>> tHRF = group.subjs(3).sess(1).runs(2). procStream.output.dcAvg.GetTime();
 
 * **Method 2**:
 >> load subj03_run02.mat  
@@ -116,9 +116,9 @@ NOTE: the Load() function used in method 1 of each example, itself calls two mor
 
 ## Extracting beta values and stats from groupResults.mat file
 **Example 1.  
->> group.subjs(1).runs(1).Load();
+>> group.subjs(1).runs(1).sess(1).Load();
 
->> group.subjs(1).runs(1).procStream.output.misc;
+>> group.subjs(1).runs(1).sess(1).procStream.output.misc;
 
 struct with fields:
 
