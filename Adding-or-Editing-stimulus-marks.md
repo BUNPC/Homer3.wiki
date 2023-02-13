@@ -10,7 +10,7 @@ BIDS is a way of organizing neuroimaging and behavioral data. Please refer to th
 To use TSV events files to edit stimulus marks, make sure the config settings parameter <font color=#53ab01>**Load Stim From TSV File**</font> is set to the value <font color=#53ab01>**Yes**</font>. To do that open Homer3 and go to the menu Settings -> Edit App Configuration. Find <font color=#53ab01>**Load Stim From TSV File**</font> in configSettingsGUI and if it is not already set to <font color=#53ab01>**Yes**</font>, then select it.
 <br></br>
 
-Display config settings GUI
+Display config settings GUI<br></br>
 <img src="images/Adding-or-Editing-stimulus-marks/configSettings.png" width="600">
 <br></br>
 
