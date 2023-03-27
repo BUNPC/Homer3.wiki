@@ -1,4 +1,4 @@
-* [hmrR_Intensity2OD.m](https://github.com/BUNPC/Homer3/wiki/hmrR_Intensity2OD)
+* [hmrR_Intensity2O](https://github.com/BUNPC/Homer3/wiki/hmrR_Intensity2OD)
 * [hmrR_Intensity2OD](https://github.com/BUNPC/Homer3/wiki/hmrR_Intensity2OD)
 * [hmrR_BandpassFilt](https://github.com/BUNPC/Homer3/wiki/hmrR_BandpassFilt)
 * [hmrR_OD2Conc](https://github.com/BUNPC/Homer3/wiki/hmrR_OD2Conc)
