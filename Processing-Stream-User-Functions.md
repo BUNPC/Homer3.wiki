@@ -5,6 +5,4 @@
 * [hmrR_BlockAvg](https://github.com/BUNPC/Homer3/wiki/hmrR_BlockAvg)
 <br></br>
 <br></br>
-<br></br>
-<br></br>
 This is a work in progress...A complete list of functions will be added soon.
