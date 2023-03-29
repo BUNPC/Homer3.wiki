@@ -19,7 +19,7 @@ Column 2 is the index of the detector from the SD.DetPos list.
 Column 3 is unused right now and contains all ones.  
 Column 4 is the index of the wavelength from SD.Lambda.  
 
-The SD structure is also incorporated in the .nirs file format, and you can create your own .sd files by using [AtlasViewer](https://github.com/BUNPC/AtlasViewer).
+The SD structure is also incorporated in the .nirs file format, and you can create your own .sd files by using [AtlasViewer](https://github.com/jayd1860/AtlasViewer).
 
 ### NIRS format file
 This file format is becoming obsolete with Homer3 because of the adoption of the SNIRF format to promote a common fNIRS file format to facilitate data sharing. The NIRS format file was the most basic unit of a HOMER2 data set and contains the result of data acquisition.  
@@ -41,14 +41,14 @@ In addition to the above parameters, additional parameters can appear in the .ni
 
 .snirf format file is a new format in Homer3. It is a universal file format for storing and sharing NIRS data independently of any specific application-specific file format such as Matlab. Please see this page https://github.com/fNIRS/snirf for more details.  
 
-Homer3 provides the SnirfClass object which reads and writes .snirf files. In addition, Homer3 provides a NirsClass object which is able to read/write the HOMER2-style .nirs files and [convert group folders consisting of .nirs files to the equivalent .snirf files](https://github.com/BUNPC/Homer3/wiki/Loading-Dataset-and-Converting-Format).
+Homer3 provides the SnirfClass object which reads and writes .snirf files. In addition, Homer3 provides a NirsClass object which is able to read/write the HOMER2-style .nirs files and [convert group folders consisting of .nirs files to the equivalent .snirf files](https://github.com/jayd1860/Homer3/wiki/Loading-Dataset-and-Converting-Format).
 
 ### CFG format file
 
-.cfg file describes the steps of data analysis, a sequence of [Homer3 functions](https://github.com/BUNPC/Homer3/wiki/Processing-Functions). In options, you can hover over each function to get help on the function and the parameters.  
-You can also create your own .cfg files by using [ProcStreamEditGUI](https://github.com/BUNPC/Homer3/wiki/Creating-your-own-processing-stream).
+.cfg file describes the steps of data analysis, a sequence of [Homer3 functions](https://github.com/jayd1860/Homer3/wiki/Processing-Functions). In options, you can hover over each function to get help on the function and the parameters.  
+You can also create your own .cfg files by using [ProcStreamEditGUI](https://github.com/jayd1860/Homer3/wiki/Creating-your-own-processing-stream).
 
 ### groupResults.mat file
 
-Homer3 does not change the original files that it uses for its analysis and clearly separates data into acquired (from original data files) and derived (any processed data). Data processed in Homer3 is saved automatically to disk and all processing results are stored in a separate groupResults.mat file. Please go to the [Output Files Section](https://github.com/BUNPC/Homer3/wiki/Output-Files) for more details.
+Homer3 does not change the original files that it uses for its analysis and clearly separates data into acquired (from original data files) and derived (any processed data). Data processed in Homer3 is saved automatically to disk and all processing results are stored in a separate groupResults.mat file. Please go to the [Output Files Section](https://github.com/jayd1860/Homer3/wiki/Output-Files) for more details.
 	
