@@ -1,2 +1,2 @@
-* [Processing-Stream-User-Functions](https://github.com/jayd1860/Homer3/wiki/Processing-Stream-User-Functions)
-* [Typical Processing Streams](https://github.com/jayd1860/Homer3/wiki/Typical-processing-streams)
+* [Processing Stream User Functions](./Processing-Stream-User-Functions)
+* [Typical Processing Streams](./Typical-processing-streams)

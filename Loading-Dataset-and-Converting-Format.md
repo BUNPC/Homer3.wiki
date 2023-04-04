@@ -17,5 +17,5 @@ Typically, a dialog usually appears to ask you to load a process options file (.
 
 The Current Processing Element window displays the list of files in the group folder. In this example, the group contains 2 subjects called A and B with 3 and 2 runs (.snirf files) respectively. A .snirf file will be generated for each .nirs file, and you can find it below the corresponding .nirs file. 
 
-Note that if you wish to perform the group-level analysis, please first organize the files with a specific directory structure as described in the [Directory Structure and Data File Organization](https://github.com/jayd1860/Homer3/wiki/Directory-structure-and-data-file-organization).
+Note that if you wish to perform the group-level analysis, please first organize the files with a specific directory structure as described in the [Directory Structure and Data File Organization](./Directory-structure-and-data-file-organization).
 

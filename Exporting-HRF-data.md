@@ -1,6 +1,6 @@
 ## Introduction:
 
-Homer3 can export HRF time course and mean HRF data to a spreadsheet-friendly text file. The mean HRF export, calculates the mean HRF for every subject X every channel X every condition in a group, and produces a file for every subject in a group. Prior to using this feature, first make sure to generate the HRF, by running the [processing stream calculation](https://github.com/jayd1860/Homer3/wiki/Running-Processing-Stream). 
+Homer3 can export HRF time course and mean HRF data to a spreadsheet-friendly text file. The mean HRF export, calculates the mean HRF for every subject X every channel X every condition in a group, and produces a file for every subject in a group. Prior to using this feature, first make sure to generate the HRF, by running the [processing stream calculation](./Running-Processing-Stream). 
 
 ## Exporting HRF:
 
@@ -8,7 +8,7 @@ As with most other features in Homer3, exporting HRF applies to the currently se
 
 To export the HRF of a specific processing element follow these steps:
 
-1. Select a current processing element you wish to export, as shown in the [Selecting Current Processing page](https://github.com/jayd1860/Homer3/wiki/Selecting-Current-Processing). 
+1. Select a current processing element you wish to export, as shown in the [Selecting Current Processing page](./Selecting-Current-Processing). 
 
 2. File menu --> Export --> HRF.  
 
@@ -37,7 +37,7 @@ Exporting mean HRF applies only the currently selected group (versus any selecte
 
 To export the mean HRF of a specific processing element follow these steps:
 
-1. Select the current group you wish to export, as shown in the [Selecting Current Processing page](https://github.com/jayd1860/Homer3/wiki/Selecting-Current-Processing). 
+1. Select the current group you wish to export, as shown in the [Selecting Current Processing page](./Selecting-Current-Processing). 
 
 2. File menu --> Export --> HRF.  
 

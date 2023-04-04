@@ -38,7 +38,7 @@ This option will not work with large files and/or large amounts of files.
 
 ## Output Folder Name
 
-The output folder name refers to the location of the output files. More documentation on output files can be seen [here](https://github.com/jayd1860/Homer3/wiki/Output-Files). The default name for the folder is set to homerOutput. See below to view an example of changing the name of the output folder.
+The output folder name refers to the location of the output files. More documentation on output files can be seen [here](./Output-Files). The default name for the folder is set to homerOutput. See below to view an example of changing the name of the output folder.
 
 <img src="images/outputfolder.PNG" width="1000">
 
@@ -46,7 +46,7 @@ This will change the name for all future creations of the output folder. Therefo
 
 ## Output File Name
 
-The output file name refers to the name of the .mat file storing the processed data. The name of this file is set to groupResults.mat as default. More documentation about groupResults.mat can be seen [here](https://github.com/jayd1860/Homer3/wiki/Output-Files).
+The output file name refers to the name of the .mat file storing the processed data. The name of this file is set to groupResults.mat as default. More documentation about groupResults.mat can be seen [here](./Output-Files).
 
 ## Fix File Name Conflicts
 
@@ -54,7 +54,7 @@ The output file name refers to the name of the .mat file storing the processed d
 
 ## Processing Stream Config File
 
-This config file holds information on the processing stream. The default name for the file is processOpt_default.cfg. In this menu, the name of this default config file can be changed. Documentation on the processing stream can be seen [here](https://github.com/jayd1860/Homer3/wiki/Typical-processing-streams).
+This config file holds information on the processing stream. The default name for the file is processOpt_default.cfg. In this menu, the name of this default config file can be changed. Documentation on the processing stream can be seen [here](./Typical-processing-streams).
 
 ## Regression Test Active
 
