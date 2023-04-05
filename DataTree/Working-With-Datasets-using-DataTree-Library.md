@@ -6,13 +6,13 @@ DataTree is used by the Homer3 graphical user interfaces to process and display 
 <br></br>
 ## Getting Started:
 <br></br>
-### Download:
+#### Download:
 <br></br>
 Download DataTree library at [DataTree](https://github.com/jayd1860/DataTree/tree/development)
 <br></br>
 (NOTE: We link to the development branch for now until the next release which is coming soon ...)
 <br></br>
-### Installation:
+#### Installation:
 <pre>
 cd  DataTree root folder
 setpaths
@@ -20,7 +20,7 @@ setpaths
 ## Examples:
 Here are a few simple but complete examples: 
 <br></br>
-## Example 1:
+#### Example 1:
 Take the following 3 subject dataset.
 <br></br>
 <img src="./DataTree/images/Dataset_Example4_twNI.png" width="300">
