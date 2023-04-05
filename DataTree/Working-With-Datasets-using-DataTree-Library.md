@@ -4,6 +4,20 @@ The core piece of Homer3 is the DataTree library which implements the data tree 
 <br></br>
 DataTree is used by the Homer3 graphical user interfaces to process and display their data but it can be used standalone as an independent application. Instead of a grpahical user interface you would use commands in the Matlab Command Window to do the same processing and display it. DataTree has command line functions built into it that can be used for these purposes. 
 <br></br>
+### Getting Started:
+<br></br>
+## Download:
+<br></br>
+Download DataTree library at [DataTree](https://github.com/jayd1860/DataTree/tree/development)
+<br></br>
+(NOTE: We link to the development branch for now until the next release which is coming soon ...)
+<br></br>
+## Installation:
+<pre>
+cd  DataTree root folder
+setpaths
+</pre>
+### Examples:
 Here are a few simple but complete examples: 
 <br></br>
 ## Example 1:
