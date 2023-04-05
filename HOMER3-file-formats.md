@@ -19,7 +19,7 @@ Column 2 is the index of the detector from the SD.DetPos list.
 Column 3 is unused right now and contains all ones.  
 Column 4 is the index of the wavelength from SD.Lambda.  
 
-The SD structure is also incorporated in the .nirs file format, and you can create your own .sd files by using [AtlasViewer](https://github.com/jayd1860/AtlasViewer).
+The SD structure is also incorporated in the .nirs file format, and you can create your own .sd files by using [AtlasViewer](https://github.com/BUNPC/AtlasViewer).
 
 ### NIRS format file
 This file format is becoming obsolete with Homer3 because of the adoption of the SNIRF format to promote a common fNIRS file format to facilitate data sharing. The NIRS format file was the most basic unit of a HOMER2 data set and contains the result of data acquisition.  

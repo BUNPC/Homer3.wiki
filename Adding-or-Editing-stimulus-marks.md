@@ -1,6 +1,6 @@
 
 # Editing stimulus marks using BIDS events TSV files (NEW):
-Homer3 is now (as of release [v1.70.1](https://github.com/jayd1860/Homer3/releases/tag/v1.70.1)) BIDS-compliant which means it recognizes and loads datasets stored in the BIDS format. 
+Homer3 is now (as of release [v1.70.1](https://github.com/BUNPC/Homer3/releases/tag/v1.70.1)) BIDS-compliant which means it recognizes and loads datasets stored in the BIDS format. 
 <br></br>
 
 BIDS is a way of organizing neuroimaging and behavioral data. Please refer to the [BIDS project home page](https://bids.neuroimaging.io/) to learn more.  Here is an [example fNIRS dataset encapsulated in the BIDS format](https://github.com/rob-luke/BIDS-NIRS-Tapping). Note especially the events.tsv files such as [sub-01_task-tapping_events.tsv](https://github.com/rob-luke/BIDS-NIRS-Tapping/blob/master/sub-01/nirs/sub-01_task-tapping_events.tsv) which mirrors SNIRF data files of the same name. 

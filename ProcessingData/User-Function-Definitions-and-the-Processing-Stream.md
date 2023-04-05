@@ -14,7 +14,7 @@ Thus, the names and formats of these input and output variables, which are defin
 A simple example:
 The following run level processing stream converts raw intensity to optical density, and then to concentration data. Then it calculates block averages of each signal following the stim marks:
 
-![Screenshot of Homer3 GUI displaying the processing stream detailed below](https://raw.githubusercontent.com/jayd1860/Homer3/master/Docs/ex_procstream.png)
+![Screenshot of Homer3 GUI displaying the processing stream detailed below](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_procstream.png)
 
 # User Functions
 
@@ -30,7 +30,7 @@ Usage options are defined in the user function help string; see below.
 
 See the Usage Options for hmrR_BlockAvg:
 
-![The usage options for each version of hmrR_BlockAvg](https://raw.githubusercontent.com/jayd1860/Homer3/master/Docs/ex_usage_options.png)
+![The usage options for each version of hmrR_BlockAvg](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_usage_options.png)
 
 There is a version of the function for use with concentration data and another for use with optical density, each with their own set of inputs and outputs. We can see the usage of each function in our processing stream by clicking on its name in the Current Processing Stream Window.
 At the most basic level, the processing stream is simply the execution of each function’s selected usage option, in order from top to bottom:
@@ -49,18 +49,18 @@ The processing stream also manages the arguments to the functions and their retu
 
 Variables which Homer3 makes available before the processing stream has been run, such as stimulus marks, imported SNIRF data, and lists of channels and timepoints to be excluded or included in analysis, are called processing stream inputs:
 
-![Processing stream inputs such as tIncMan, mlActMan, mlVis, acquired](https://raw.githubusercontent.com/jayd1860/Homer3/master/Docs/ex_inputs.png) 
+![Processing stream inputs such as tIncMan, mlActMan, mlVis, acquired](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_inputs.png) 
 
 When the processing stream finishes running, `dod`, `dc`, and any other variables returned by the processing stream will be saved to disk within groupResults.mat. These are called processing stream outputs:
 
-![Processing stream outputs such as dod, dc, dodAvg, dcAvg, dodAvgStd, dcAvgAStd, dodSum2, dcSum2, tHRF, nTrials](https://raw.githubusercontent.com/jayd1860/Homer3/master/Docs/ex_outputs.png)
+![Processing stream outputs such as dod, dc, dodAvg, dcAvg, dodAvgStd, dcAvgAStd, dodSum2, dcSum2, tHRF, nTrials](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_outputs.png)
 
 When users define their own inputs and outputs, they show up under “misc” by default.
 
 ### Parameters
 Not all arguments passed to the functions in the example above come from the processing stream inputs or the output of previous functions; namely, `ppf` in `hmrR_OD2Conc` and `trange` in hmrR_BlockAvg. These arguments are called parameters, which means they are defined by the user via the Edit Options dialog.
   
-![Screenshot of Homer's edit options GUI](https://raw.githubusercontent.com/jayd1860/Homer3/master/Docs/ex_edit_options_gui.png)
+![Screenshot of Homer's edit options GUI](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_edit_options_gui.png)
 
 Hovering over a parameter’s name in this GUI will display a tooltip which offers details about the parameter and the values it can take.
 Homer3 knows which arguments are parameters and what their default values should be because it is defined in the user function help string. 
@@ -74,7 +74,7 @@ User functions must be the first function in their own .m file, and must be loca
 ### The Help String
 The help string is broken into 7 parts. Each part is required.
 
-![A screenshot of Homer3 displaying the help section detailed below](https://raw.githubusercontent.com/jayd1860/Homer3/master/Docs/ex_helpstring.png)
+![A screenshot of Homer3 displaying the help section detailed below](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/ex_helpstring.png)
 
 The SYNTAX section of the help string should mirror the actual function which is defined in the .m file.
 ```matlab

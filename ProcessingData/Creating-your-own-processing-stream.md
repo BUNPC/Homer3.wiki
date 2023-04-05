@@ -3,7 +3,7 @@ If you have specific data processing needs that vary from the default configurat
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/OpenProcessingGui.png" width="800">
+<img src="../images/SelectProc/OpenProcessingGui.png" width="800">
 <br></br>
 <br></br>
 
@@ -11,7 +11,7 @@ If you have specific data processing needs that vary from the default configurat
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/ProcStreamEditGuiWindow.png" width="800">
+<img src="../images/SelectProc/ProcStreamEditGuiWindow.png" width="800">
 <br></br>
 <br></br>
  
@@ -24,7 +24,7 @@ If you have specific data processing needs that vary from the default configurat
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/ClearAllFunctions.png" width="800">
+<img src="../images/SelectProc/ClearAllFunctions.png" width="800">
 <br></br>
 <br></br>
 
@@ -32,7 +32,7 @@ The dialog would look like this, with no entries in the Current Processing Strea
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/BlankStreamWindow.png" width="800">
+<img src="../images/SelectProc/BlankStreamWindow.png" width="800">
 <br></br>
 <br></br>
  
@@ -46,13 +46,13 @@ To create this processing stream, select each of the four functions above from t
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/AddingFunctions.png" width="800">
+<img src="../images/SelectProc/AddingFunctions.png" width="800">
 <br></br>
 <br></br>
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/ProcessingStreamExample.png" width="800">
+<img src="../images/SelectProc/ProcessingStreamExample.png" width="800">
 <br></br>
 <br></br>
  
@@ -60,7 +60,7 @@ To create this processing stream, select each of the four functions above from t
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/UpDownFunctions.png" width="800">
+<img src="../images/SelectProc/UpDownFunctions.png" width="800">
 <br></br>
 <br></br>
  
@@ -68,13 +68,13 @@ To create this processing stream, select each of the four functions above from t
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/FunctionsForSubj.png" width="800">
+<img src="../images/SelectProc/FunctionsForSubj.png" width="800">
 <br></br>
 <br></br>
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/FunctionsForGroup.png" width="800">
+<img src="../images/SelectProc/FunctionsForGroup.png" width="800">
 <br></br>
 <br></br>
  
@@ -82,13 +82,13 @@ To create this processing stream, select each of the four functions above from t
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/SaveConfigFile.png" width="800">
+<img src="../images/SelectProc/SaveConfigFile.png" width="800">
 <br></br>
 <br></br>
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/GiveName2ConfigFile.png" width="800">
+<img src="../images/SelectProc/GiveName2ConfigFile.png" width="800">
 <br></br>
 <br></br>
 
