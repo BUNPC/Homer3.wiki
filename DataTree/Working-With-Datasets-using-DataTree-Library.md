@@ -1,4 +1,3 @@
-# Working with Datasets using DataTree Library
 <br></br>
 The core piece of Homer3 is the DataTree library which implements the data tree storing the group data and the processing stream used to process it. By process we mean to generate the group, subject, session and run HRFs using the configured processing stream.  
 <br></br>
