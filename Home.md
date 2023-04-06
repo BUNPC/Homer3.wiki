@@ -4,7 +4,7 @@
 * [Manually Excluding Channels]()
 * [Manually Excluding Data]()
 * [Configuring Processing Function Parameters]()
-* [Processing Data](./ProcessingData/Processing-Streams)
+* [Processing Data](./Processing-Streams)
 * [Viewing Processed Data](./Viewing-HRF-in-Probe-Space)
 * [Working with Datasets using DataTree Library](./Working-With-Datasets-using-DataTree-Library)
 * [Working with SNIRF files standalone](./Standalone-SNIRF-loading-and-saving)
