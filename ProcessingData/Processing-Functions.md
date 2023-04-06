@@ -5,8 +5,8 @@ These functions can also be used without Homer3 GUI. Please follow [this instruc
 For details about user functions and the processing stream and guidance on writing custom user functions, see [this page](./User-Function-Definitions-and-the-Processing-Stream).
 
 ### Run Level Functions (Homer3)
-1. [hmrR_BandpassFilt](./UserFunctions/hmrR_BandpassFilt)
-2. [hmrR_BlockAvg](./UserFunctions/hmrR_BlockAvg)
+1. [hmrR_BandpassFilt](./hmrR_BandpassFilt)
+2. [hmrR_BlockAvg](./hmrR_BlockAvg)
 3. [hmrR_GLM](./UserFunctions/hmrR_GLM)
 4. [hmrR_Intensity2OD](./UserFunctions/hmrR_Intensity2OD)   
 5. [hmrR_MotionArtifact](./UserFunctions/hmrR_MotionArtifact)  
