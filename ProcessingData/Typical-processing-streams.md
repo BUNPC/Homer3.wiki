@@ -18,7 +18,7 @@ c) [hmrR_OD2Conc](./hmrR_OD2Conc): converts the filtered optical density to hemo
 d) [hmrR_GLM](./hmrR_GLM): and finally estimates the HRF using GLM analysis.
 <br></br>
 <br></br>
-<img src="../images/Functions/typicalCFG02.PNG" width="900">
+<img src="./typicalCFG02.PNG" width="900">
 <br></br>
 Here, these parameter settings build a design matrix with Gaussian basis functions, 3 drift regressors AND with a short separation regressor based on the nearest SS channel.
 
@@ -27,7 +27,7 @@ fNIRS allows measurements in relatively unrestrained environments and is prone t
 The following is a typical processing stream including the functions of pruning channels, identifying and rejecting MAs.
 <br></br>
 <br></br>
-<img src="../images/Functions/typicalCFG03.PNG" width="600">
+<img src="./typicalCFG03.PNG" width="600">
 <br></br>
 <br></br>
 [hmrR_PruneChannels](./hmrR_PruneChannels) is used to prune channels from the measurement list if their signal is too weak, too strong, or their standard deviation is too great. Whether the data meets these conditions depends on the parameters of this function: dRange, SNRthresh, SDrange, and reset.
@@ -47,17 +47,17 @@ The following is a typical processing stream including the functions of pruning 
 Motion artifacts will be marked with pink patches, and excluded stimuli will appear as doted lines in the Homer3 GUI, as shown in the below figure. 
 <br></br>
 <br></br>
-<img src="../images/Functions/typicalCFG03b.png" width="600">
+<img src="../typicalCFG03b.png" width="600">
 <br></br>
 <br></br>
 Note: When computing the HRF by block-averaging (hmrBlockAvg), the stimulus blocks containing motion artifact will only be excluded if explicitly instructed with the StimRejection function. When computing the HRF by GLM analysis (hmrGLM), the uncorrected MA segments will be excluded from the analysis.
 
 ### Motion artifact corrections
-If you have a limited number of trials, motion artifact correction would be a better option than StimRejection. There are multiple advanced functions you can incorporate in the processing stream to perform motion artifact correction, such as [MotionCorrectSpline](./UserFunctions/hmrR_MotionCorrectSpline), [MotionCorrectPCA](./UserFunctions/hmrR_MotionCorrectPCA), [MotionCorrectPCArecurse](./UserFunctions/hmrR_MotionCorrectPCArecurse), [MotionCorrectWavelet](./UserFunctions/hmrR_MotionCorrectWavelet), and [MotionCorrectCbsi](./UserFunctions/hmrR_MotionCorrectCbsi).  
+If you have a limited number of trials, motion artifact correction would be a better option than StimRejection. There are multiple advanced functions you can incorporate in the processing stream to perform motion artifact correction, such as [MotionCorrectSpline](./hmrR_MotionCorrectSpline), [MotionCorrectPCA](./hmrR_MotionCorrectPCA), [MotionCorrectPCArecurse](./hmrR_MotionCorrectPCArecurse), [MotionCorrectWavelet](./hmrR_MotionCorrectWavelet), and [MotionCorrectCbsi](./hmrR_MotionCorrectCbsi).  
 Here gives the processing stream containing all MA correction options and their typical parameters. 
 <br></br>
 <br></br>
-<img src="../images/Functions/typicalCFG04.PNG" width="900">
+<img src="../typicalCFG04.PNG" width="900">
 <br></br>
 <br></br>
 It should be noted that there are advantages and limitations for each method of MA correction. For example, Spline motion correction is a simple, fast approach that can correct signal offsets and MA segments, but requires a reliable technique to identify segments and sometimes results in overfitting. PCA filter is very efficient when motion is the dominant source of variance (such as for infants) but tends to remove too much of the activation signal in adults. Wavelet performs better at maintaining frequency content, in particular keeps physiology, but this method does not correct signal offsets and works slower than other approaches.   
