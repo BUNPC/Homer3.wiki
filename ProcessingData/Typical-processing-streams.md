@@ -1,10 +1,10 @@
 Homer3 enables you to create your own processing stream files in the Process Stream GUI. This document provides typical processing streams that are used to analyze fNIRS datasets in the Homer3 toolbox. 
 ### Basic configuration file
 The basic processing streams typically include four functions:  
-a) [hmrR_Intensity2OD](./UserFunctions/hmrR_Intensity2OD): converts raw data to optical density;  
-b) [hmrR_BandpassFilt](./UserFunctions/hmrR_BandpassFilt): performs a band-pass filter on optical density data;  
-c) [hmrR_OD2Conc](./UserFunctions/hmrR_OD2Conc): converts the filtered optical density to hemoglobin concentration;  
-d) [hmrR_BlockAvg](./UserFunctions/hmrR_BlockAvg): and finally calculates the average hemodynamic response function (HRF).
+a) [hmrR_Intensity2OD](./hmrR_Intensity2OD): converts raw data to optical density;  
+b) [hmrR_BandpassFilt](./hmrR_BandpassFilt): performs a band-pass filter on optical density data;  
+c) [hmrR_OD2Conc](./hmrR_OD2Conc): converts the filtered optical density to hemoglobin concentration;  
+d) [hmrR_BlockAvg](./hmrR_BlockAvg): and finally calculates the average hemodynamic response function (HRF).
 <br></br>
 <br></br>
 <img src="../images/Functions/typicalCFG01.PNG" width="800">
@@ -12,10 +12,10 @@ d) [hmrR_BlockAvg](./UserFunctions/hmrR_BlockAvg): and finally calculates the av
 
 ### GLM analysis
 You can also estimate the HRF using general linear model (GLM) analysis by incorporating the GLM function in the basic stream. The following processing stream provides typical processing and parameters for short-separation regression using the GLM approach, typically including four functions:  
-a) [hmrR_Intensity2OD](./UserFunctions/hmrR_Intensity2OD): converts raw data to optical density;  
-b) [hmrR_BandpassFilt](./UserFunctions/hmrR_BandpassFilt): performs a band-pass filter on optical density data;  
-c) [hmrR_OD2Conc](./UserFunctions/hmrR_OD2Conc): converts the filtered optical density to hemoglobin concentration;  
-d) [hmrR_GLM](./UserFunctions/hmrR_GLM): and finally estimates the HRF using GLM analysis.
+a) [hmrR_Intensity2OD](./hmrR_Intensity2OD): converts raw data to optical density;  
+b) [hmrR_BandpassFilt](./hmrR_BandpassFilt): performs a band-pass filter on optical density data;  
+c) [hmrR_OD2Conc](./hmrR_OD2Conc): converts the filtered optical density to hemoglobin concentration;  
+d) [hmrR_GLM](./hmrR_GLM): and finally estimates the HRF using GLM analysis.
 <br></br>
 <br></br>
 <img src="../images/Functions/typicalCFG02.PNG" width="900">
@@ -30,19 +30,19 @@ The following is a typical processing stream including the functions of pruning 
 <img src="../images/Functions/typicalCFG03.PNG" width="600">
 <br></br>
 <br></br>
-[hmrR_PruneChannels](./UserFunctions/hmrR_PruneChannels) is used to prune channels from the measurement list if their signal is too weak, too strong, or their standard deviation is too great. Whether the data meets these conditions depends on the parameters of this function: dRange, SNRthresh, SDrange, and reset.
+[hmrR_PruneChannels](./hmrR_PruneChannels) is used to prune channels from the measurement list if their signal is too weak, too strong, or their standard deviation is too great. Whether the data meets these conditions depends on the parameters of this function: dRange, SNRthresh, SDrange, and reset.
 * **dRange** – If mean(data) < dRange(1) or > dRange(2) then it is excluded as an active channel. Default: dRange(1)=1e+04, dRange(1)=1e+07. 
 * **SNRthresh** – If mean(data)/std(data) < SNRthresh then it is excluded as an active channel. Default: 2.
 * **SDrange** – prune channels with a source-detector separation < SDrange(1) or > SDrange(2). Default: SDRange(1)=0, SDRange(2)=45.
 * **reset** – reset previously pruned channels (automatic and manual). 
 
-[hmrR_MotionArtifactByChannel](./UserFunctions/hmrR_MotionArtifactByChannel) performs channel-wise motion artifacts identification in an input data matrix d. If any active data channel exhibits a signal change greater than STDEVthresh or AMPthresh, then a segment of data around that time point is marked as a motion artifact. 
+[hmrR_MotionArtifactByChannel](./hmrR_MotionArtifactByChannel) performs channel-wise motion artifacts identification in an input data matrix d. If any active data channel exhibits a signal change greater than STDEVthresh or AMPthresh, then a segment of data around that time point is marked as a motion artifact. 
 * **tMotion**– Check for signal change indicative of a motion artifact over time range tMotion. Units of seconds.
 * **tMask**– Mark data over +/- tMask seconds around the identified motion artifact as a motion artifact. Units of seconds.
 * **STDEVthresh**– If the signal d for any given active channel changes by more that STDEVthresh × stdev(d) over the time interval tMotion, then this time point is marked as a motion artifact. The standard deviation (stdev) is determined for each channel independently.
 * **AMPthresh**– If the signal d for any given active channel changes by more that AMPthresh over the time interval tMotion, then this time point is marked as a motion artifact.
 
-[hmrR_StimRejection](./UserFunctions/hmrR_StimRejection) excludes from HRF calculation the stimuli that fall within the time points of segments identified as motion artifacts. Its parameter tRange is an array of two numbers [t1 t2] specifying how many seconds surrounding motion artifacts. Typical values are t1=-2 and t2 equal to the stimulus duration. The stimulus is the time-0 point. In this example, tRange = [-2 20] means if there is a motion artifact within 2 seconds before and 20 seconds after a stimulus, the block corresponding to this stimulus is excluded from the block-averaging to compute the HRF.  
+[hmrR_StimRejection](./hmrR_StimRejection) excludes from HRF calculation the stimuli that fall within the time points of segments identified as motion artifacts. Its parameter tRange is an array of two numbers [t1 t2] specifying how many seconds surrounding motion artifacts. Typical values are t1=-2 and t2 equal to the stimulus duration. The stimulus is the time-0 point. In this example, tRange = [-2 20] means if there is a motion artifact within 2 seconds before and 20 seconds after a stimulus, the block corresponding to this stimulus is excluded from the block-averaging to compute the HRF.  
 
 Motion artifacts will be marked with pink patches, and excluded stimuli will appear as doted lines in the Homer3 GUI, as shown in the below figure. 
 <br></br>
