@@ -7,7 +7,7 @@ c) [hmrR_OD2Conc](./hmrR_OD2Conc): converts the filtered optical density to hemo
 d) [hmrR_BlockAvg](./hmrR_BlockAvg): and finally calculates the average hemodynamic response function (HRF).
 <br></br>
 <br></br>
-<img src="./images/typicalCFG01.PNG" width="800">
+<img src="./ProcessingData/images/typicalCFG01.PNG" width="800">
 <br></br>
 
 ### GLM analysis
