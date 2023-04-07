@@ -7,7 +7,7 @@ c) [hmrR_OD2Conc](./hmrR_OD2Conc): converts the filtered optical density to hemo
 d) [hmrR_BlockAvg](./hmrR_BlockAvg): and finally calculates the average hemodynamic response function (HRF).
 <br></br>
 <br></br>
-<img src="./typicalCFG01.PNG" width="800">
+<img src="../images/Functions/typicalCFG01.PNG" width="800">
 <br></br>
 
 ### GLM analysis
@@ -18,7 +18,7 @@ c) [hmrR_OD2Conc](./hmrR_OD2Conc): converts the filtered optical density to hemo
 d) [hmrR_GLM](./hmrR_GLM): and finally estimates the HRF using GLM analysis.
 <br></br>
 <br></br>
-<img src="./typicalCFG02.PNG" width="900">
+<img src="../images/Functions/typicalCFG02.PNG" width="900">
 <br></br>
 Here, these parameter settings build a design matrix with Gaussian basis functions, 3 drift regressors AND with a short separation regressor based on the nearest SS channel.
 
@@ -27,10 +27,10 @@ fNIRS allows measurements in relatively unrestrained environments and is prone t
 The following is a typical processing stream including the functions of pruning channels, identifying and rejecting MAs.
 <br></br>
 <br></br>
-<img src="./typicalCFG03.PNG" width="600">
+<img src="../images/Functions/typicalCFG03.PNG" width="600">
 <br></br>
 <br></br>
-[hmrR_PruneChannels](./hmrR_PruneChannels) is used to prune channels from the measurement list if their signal is too weak, too strong, or their standard deviation is too great. Whether the data meets these conditions depends on the parameters of this function: dRange, SNRthresh, SDrange, and reset.
+[hmrR_PruneChannels](hmrR_PruneChannels) is used to prune channels from the measurement list if their signal is too weak, too strong, or their standard deviation is too great. Whether the data meets these conditions depends on the parameters of this function: dRange, SNRthresh, SDrange, and reset.
 * **dRange** – If mean(data) < dRange(1) or > dRange(2) then it is excluded as an active channel. Default: dRange(1)=1e+04, dRange(1)=1e+07. 
 * **SNRthresh** – If mean(data)/std(data) < SNRthresh then it is excluded as an active channel. Default: 2.
 * **SDrange** – prune channels with a source-detector separation < SDrange(1) or > SDrange(2). Default: SDRange(1)=0, SDRange(2)=45.
@@ -47,7 +47,7 @@ The following is a typical processing stream including the functions of pruning 
 Motion artifacts will be marked with pink patches, and excluded stimuli will appear as doted lines in the Homer3 GUI, as shown in the below figure. 
 <br></br>
 <br></br>
-<img src="../typicalCFG03b.png" width="600">
+<img src="../images/Functions/typicalCFG03b.png" width="600">
 <br></br>
 <br></br>
 Note: When computing the HRF by block-averaging (hmrBlockAvg), the stimulus blocks containing motion artifact will only be excluded if explicitly instructed with the StimRejection function. When computing the HRF by GLM analysis (hmrGLM), the uncorrected MA segments will be excluded from the analysis.
@@ -57,7 +57,7 @@ If you have a limited number of trials, motion artifact correction would be a be
 Here gives the processing stream containing all MA correction options and their typical parameters. 
 <br></br>
 <br></br>
-<img src="../typicalCFG04.PNG" width="900">
+<img src="../images/Functions/typicalCFG04.PNG" width="900">
 <br></br>
 <br></br>
 It should be noted that there are advantages and limitations for each method of MA correction. For example, Spline motion correction is a simple, fast approach that can correct signal offsets and MA segments, but requires a reliable technique to identify segments and sometimes results in overfitting. PCA filter is very efficient when motion is the dominant source of variance (such as for infants) but tends to remove too much of the activation signal in adults. Wavelet performs better at maintaining frequency content, in particular keeps physiology, but this method does not correct signal offsets and works slower than other approaches.   
