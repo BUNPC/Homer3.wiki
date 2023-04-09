@@ -22,7 +22,7 @@ Here are a few simple but complete examples:
 #### Example 1:
 Take the following 3 subject dataset.
 <br></br>
-<img src="./DataTree/images/Dataset_Example4_twNI.png" width="300">
+<img src="./images/Dataset_Example4_twNI.png" width="300">
 <br></br>
  Change current folder to root data set folder:
 <pre>
