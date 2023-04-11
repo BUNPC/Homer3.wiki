@@ -2,13 +2,13 @@ To load a processing stream that you already have into the ProcStreamEditGUI, cl
 
 <br></br>
 <br></br>
-<img src="../images/SelectProc/LoadConfigFile.png" width="800">
+<img src="./images/SelectProc/LoadConfigFile.png" width="800">
 <br></br>
 <br></br>
 
 <br></br>
 <br></br>
-<img src="../images/SelectProc/SelectConfigFile.png" width="600">
+<img src="./images/SelectProc/SelectConfigFile.png" width="600">
 <br></br>
 <br></br>
 
@@ -18,6 +18,6 @@ After that, you can exit from the ProcStreamEditGUI by clicking the **Exit** but
 
 <br></br>
 <br></br>
-<img src="../images/SelectProc/ExitProcstreamGUI.png" width="800">
+<img src="./images/SelectProc/ExitProcstreamGUI.png" width="800">
 <br></br>
 <br></br>

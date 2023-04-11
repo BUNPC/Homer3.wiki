@@ -22,7 +22,7 @@ Here are a few simple but complete examples:
 #### Example 1:
 Take the following 3 subject dataset.
 <br></br>
-<img src="./images/Dataset_Example4_twNI.png" width="300">
+<img src="./images/DataTree/Dataset_Example4_twNI.png" width="300">
 <br></br>
  Change current folder to root data set folder:
 <pre>
@@ -41,7 +41,7 @@ obj.Load();
 sdPairsSelect = [2,3,0,1; 3,5,0,1; 4,6,0,1];
 h = obj.Plot('raw', sdPairsSelect);
 </pre>
-<img src="./DataTree/images/Raw-Data-Plot-CurrElem-Example4_twNI.png" width="1000">
+<img src="./images/DataTree/Raw-Data-Plot-CurrElem-Example4_twNI.png" width="1000">
 <br></br>
 Now run processing stream for current element and plot oncentration HRF for HbR of condition 1, for 3 channels with source/detector pairs, [2,3], [3,5] and [4,6]:
 <br>
@@ -51,12 +51,6 @@ h = obj.Plot('conc hrf', sdPairsSelect);
 obj.Calc();
 </pre>
 <img src="./DataTree/images/HRF-data-Plot-CurrElem-Example4_twNI.png" width="1000">
-<br></br>
-<br></br>
-<br></br>
-<br></br>
-<br></br>
-<br></br>
 <br></br>
 <br></br>
 <br></br>
