@@ -9,7 +9,7 @@ It is important to understand how the processing stream is executed in order to 
 
 In Homer3, analysis is carried out by a series of user functions that are each a part of a processing stream. When these functions are defined to have arguments and return values which share the same names, these variables are manipulated over the course of the processing stream’s execution, allowing multiple functions to generate the desired output in series.
 
-Thus, the names and formats of these input and output variables, which are defined by the Homer3 documentation and standards such as the [SNIRF file specification](https://github.com/fNIRS/snirf/blob/master/snirf_specification.md), are critically important. A table of the most frequently used processing stream inputs, outputs, variables, and their formats is available [here](https://github.com/BUNPC/Homer3/wiki/Input-and-Output-Names-and-Formats).
+Thus, the names and formats of these input and output variables, which are defined by the Homer3 documentation and standards such as the [SNIRF file specification](https://github.com/fNIRS/snirf/blob/master/snirf_specification.md), are critically important. A table of the most frequently used processing stream inputs, outputs, variables, and their formats is available [here](./Input-and-Output-Names-and-Formats).
 
 A simple example:
 The following run level processing stream converts raw intensity to optical density, and then to concentration data. Then it calculates block averages of each signal following the stim marks:

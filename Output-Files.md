@@ -8,14 +8,14 @@ In this instruction, .snirf files are stored in the Group01 folder and organized
 <br></br>
 <br></br>
 NOTE：Any directory that contains one or more files with the .snirf extension is considered by Homer3 to be a group, organized into sub-groups called sessions or subjects. Subject level analysis is the average of runs for that subject.  
-More details about directory structure and data file organization can be found from [here](https://github.com/BUNPC/Homer3/wiki/Directory-structure-and-data-file-organization).
+More details about directory structure and data file organization can be found from [here](./Directory-structure-and-data-file-organization).
 
 groupResults.mat contains the entire data tree, an array of group objects (and their subject and run objects), BUT with empty procStream.output. In the groupResults.mat file, the run elements in the data tree have empty acquired data fields, in addition to the procStream.output. When the current element in Homer3 MainGUI is a run, procStream.output is loaded from the corresponding .mat file AND acquired data is loaded from the corresponding acquisition file.
 
 ## Accessing data in groupResults.mat file
 If you wish to work with groupResults.mat file standalone (outside of Homer3), an easy way to load the data is to use the Load() method belonging to all the data tree classes. NOTE that you only need to use this method to access data when the storage scheme in groupResults.mat is distributed - this is the default in Homer3 as set in the AppConfig.cfg file.  
 
-See [this page](https://github.com/BUNPC/Homer3/wiki/Input-and-Output-Names-and-Formats) for detailed descriptions of Homer3's output variables.
+See [this page](./Input-and-Output-Names-and-Formats) for detailed descriptions of Homer3's output variables.
 
 Here are two examples of how data is accessed in groupResults.mat:  
 **Example 1. To access run-level data**  

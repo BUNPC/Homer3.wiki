@@ -1,7 +1,7 @@
 ### Homer Input Files (Homer3)
-1. [File formats](https://github.com/BUNPC/Homer3/wiki/HOMER3-file-formats)
-2. [Directory structure and data file organization](https://github.com/BUNPC/Homer3/wiki/Directory-structure-and-data-file-organization)  
-3. [Stand-alone SNIRF loader and saver](https://github.com/BUNPC/Homer3/wiki/Standalone-SNIRF-loading-and-saving)
+1. [File formats](./HOMER3-file-formats)
+2. [Directory structure and data file organization](./Directory-structure-and-data-file-organization)  
+3. [Stand-alone SNIRF loader and saver](./Standalone-SNIRF-loading-and-saving)
 
 ### Format for .nirs file and conversion tools (Homer2)
 1. [NIRS data file format](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Homer_Input_Files#NIRS_data_file_format)  

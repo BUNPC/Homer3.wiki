@@ -8,7 +8,7 @@ Install Git on your computer. Installation links for all platforms are available
 
 2. Run `git clone https://github.com/BUNPC/Homer3`, creating the Homer3 folder in your current directory.
 
-Homer3 can now be [run](https://github.com/BUNPC/Homer3/wiki/Download-and-Installation#installing-and-running-homer3-if-you-have-matlab) from the newly-created folder!
+Homer3 can now be [run](./Download-and-Installation#installing-and-running-homer3-if-you-have-matlab) from the newly-created folder!
 
 ### Updating Homer3
 
@@ -28,11 +28,11 @@ Select Clone Repository. Use the URL tab to clone the repository. Type in the re
 
 ![Clone the repo using the URL tab](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/clone.png)
 
-Homer3 can now be [run](https://github.com/BUNPC/Homer3/wiki/Download-and-Installation#installing-and-running-homer3-if-you-have-matlab) from the newly-created folder!
+Homer3 can now be [run](./Download-and-Installation#installing-and-running-homer3-if-you-have-matlab) from the newly-created folder!
 
 ### Updating Homer3
 
-Stash or discard all changes you have made to the repository from the Branch menu. WARNING: This will ERASE any files you have added to the application directory such as User Functions and config files, and remove any changes you have made to Homer's files! If you want to update Homer3 without deleting added added files such as User Functions, see [above](https://github.com/BUNPC/Homer3/wiki/Installing-and-updating-Homer3-with-Git-or-GitHub-Desktop#updating-homer3).
+Stash or discard all changes you have made to the repository from the Branch menu. WARNING: This will ERASE any files you have added to the application directory such as User Functions and config files, and remove any changes you have made to Homer's files! If you want to update Homer3 without deleting added added files such as User Functions, see [above](./Installing-and-updating-Homer3-with-Git-or-GitHub-Desktop#updating-homer3).
 
 ![Discard all changes from the Branch menu](https://raw.githubusercontent.com/BUNPC/Homer3/master/Docs/delete.png)
 

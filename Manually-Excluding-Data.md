@@ -1,3 +1,5 @@
+## Manually Excluding Data
+
 Excluding data manually means marking the time points where data is deemed to be invalid. While this by itself will not shorten the time course in the calculation of OD or Concentration, any stimulus marks contained within the marked time points will not be included in the HRF calculation. Data can be determined to be invalid if the signal changes are due to a factor other than hemodynamic response to brain activity or physiology, such as the motion of the subject. This can be done by visually examining the raw signal in the Data Plot window.  
 
 To manually exclude portions of data from being processed, click the Exclude Time radio button in the Motion Artifacts window.  

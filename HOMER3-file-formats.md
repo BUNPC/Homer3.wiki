@@ -41,14 +41,14 @@ In addition to the above parameters, additional parameters can appear in the .ni
 
 .snirf format file is a new format in Homer3. It is a universal file format for storing and sharing NIRS data independently of any specific application-specific file format such as Matlab. Please see this page https://github.com/fNIRS/snirf for more details.  
 
-Homer3 provides the SnirfClass object which reads and writes .snirf files. In addition, Homer3 provides a NirsClass object which is able to read/write the HOMER2-style .nirs files and [convert group folders consisting of .nirs files to the equivalent .snirf files](https://github.com/BUNPC/Homer3/wiki/Loading-Dataset-and-Converting-Format).
+Homer3 provides the SnirfClass object which reads and writes .snirf files. In addition, Homer3 provides a NirsClass object which is able to read/write the HOMER2-style .nirs files and [convert group folders consisting of .nirs files to the equivalent .snirf files](./Loading-Dataset-and-Converting-Format).
 
 ### CFG format file
 
-.cfg file describes the steps of data analysis, a sequence of [Homer3 functions](https://github.com/BUNPC/Homer3/wiki/Processing-Functions). In options, you can hover over each function to get help on the function and the parameters.  
-You can also create your own .cfg files by using [ProcStreamEditGUI](https://github.com/BUNPC/Homer3/wiki/Creating-your-own-processing-stream).
+.cfg file describes the steps of data analysis, a sequence of [Homer3 functions](./Processing-Functions). In options, you can hover over each function to get help on the function and the parameters.  
+You can also create your own .cfg files by using [ProcStreamEditGUI](./Creating-your-own-processing-stream).
 
 ### groupResults.mat file
 
-Homer3 does not change the original files that it uses for its analysis and clearly separates data into acquired (from original data files) and derived (any processed data). Data processed in Homer3 is saved automatically to disk and all processing results are stored in a separate groupResults.mat file. Please go to the [Output Files Section](https://github.com/BUNPC/Homer3/wiki/Output-Files) for more details.
+Homer3 does not change the original files that it uses for its analysis and clearly separates data into acquired (from original data files) and derived (any processed data). Data processed in Homer3 is saved automatically to disk and all processing results are stored in a separate groupResults.mat file. Please go to the [Output Files Section](./Output-Files) for more details.
 	

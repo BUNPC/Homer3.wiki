@@ -5,7 +5,6 @@ After running the processing stream, the motion artifacts that have been detecte
 <img src="images/GUI/ViewMotionArtifacts.png" width="800">
 <br></br>
 <br></br>
-
 ### Viewing Optical density and Hemoglobin concentration:
 Optical density (OD) can be displayed by   
 (1) selecting a file in the Current Processing window,  
@@ -17,7 +16,6 @@ In the example below, the optical density of the two channels is displayed at 69
 <img src="images/GUI/ViewOD.png" width="800">
 <br></br>
 <br></br>
-
 Hemoglobin concentration can be displayed by  
 (1) selecting a file in the Current Processing window,  
 (2) clicking the **Conc** radio button,  

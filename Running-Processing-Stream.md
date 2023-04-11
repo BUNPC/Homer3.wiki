@@ -3,7 +3,7 @@ After selecting the desired processing stream and modifying the parameter settin
 
 <br></br>
 <br></br>
-<img src="images/RunProc/CalculateForRun.png" width="800">
+<img src="../images/RunProc/CalculateForRun.png" width="800">
 <br></br>
 <br></br>
   
@@ -11,7 +11,7 @@ After selecting the desired processing stream and modifying the parameter settin
 
 <br></br>
 <br></br>
-<img src="images/RunProc/CalculateForSubj.png" width="800">
+<img src="../images/RunProc/CalculateForSubj.png" width="800">
 <br></br>
 <br></br>
 
@@ -19,7 +19,7 @@ After selecting the desired processing stream and modifying the parameter settin
 
 <br></br>
 <br></br>
-<img src="images/RunProc/CalculateForGroup.png" width="800">
+<img src="../images/RunProc/CalculateForGroup.png" width="800">
 <br></br>
 <br></br>
   

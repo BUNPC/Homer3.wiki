@@ -5,7 +5,7 @@ You can check the current processing stream and edit the parameters options in t
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/EditOptions.png" width="800">
+<img src="../images/SelectProc/EditOptions.png" width="800">
 <br></br>
 <br></br>
 
@@ -13,7 +13,7 @@ You can check the current processing stream and edit the parameters options in t
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/DefaultProcessingStream.png" width="600">
+<img src="../images/SelectProc/DefaultProcessingStream.png" width="600">
 <br></br>
 <br></br>
 
@@ -23,7 +23,7 @@ The default provides a simple processing stream as an example consisting of four
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/ParametersDialog.png" width="600">
+<img src="../images/SelectProc/ParametersDialog.png" width="600">
 <br></br>
 <br></br>
 
@@ -32,7 +32,7 @@ The default provides a simple processing stream as an example consisting of four
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/EditOptionsforRun.png" width="800">
+<img src="../images/SelectProc/EditOptionsforRun.png" width="800">
 <br></br>
 <br></br>
 
@@ -40,7 +40,7 @@ The default provides a simple processing stream as an example consisting of four
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/EditOptionsforSubj.png" width="800">
+<img src="../images/SelectProc/EditOptionsforSubj.png" width="800">
 <br></br>
 <br></br>
 
@@ -48,7 +48,7 @@ The default provides a simple processing stream as an example consisting of four
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/EditOptionsforGroup.png" width="800">
+<img src="../images/SelectProc/EditOptionsforGroup.png" width="800">
 <br></br>
 <br></br>
 
