@@ -50,7 +50,7 @@ sdPairsSelect = [2,3,1,2; 3,5,1,2; 4,6,1,2];
 h = obj.Plot('conc hrf', sdPairsSelect);
 obj.Calc();
 </pre>
-<img src="./DataTree/images/HRF-data-Plot-CurrElem-Example4_twNI.png" width="1000">
+<img src="./images/DataTree/HRF-data-Plot-CurrElem-Example4_twNI.png" width="1000">
 <br></br>
 <br></br>
 <br></br>
