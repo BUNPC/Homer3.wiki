@@ -1,4 +1,4 @@
-After processing fNIRS datasets with Homer3, a "derivatives" folder will be generated automatically. The subfolder "homer" under the "derivatives" folder contains a groupResults.mat file and a .mat file for each group, subject, and run. 
+After processing fNIRS datasets with Homer3, a "derivatives" folder will be generated automatically. The subfolder "homer" under the "derivatives" folder contains a groupResults.mat file and a .mat file for each group, subject, session and run. The subject, session and run files are under the dedicated subject folders.
 
 NOTE：Any directory that contains one or more files with the .snirf extension is considered by Homer3 to be a group, organized into sub-groups called sessions or subjects. Subject level analysis is the average of runs for that subject.  
 More details about directory structure and data file organization can be found from [here](./Directory-structure-and-data-file-organization).
