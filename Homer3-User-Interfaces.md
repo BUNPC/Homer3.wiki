@@ -10,11 +10,10 @@ MainGUI, StimEditGUI, ProcStreamEditGUI, ProcStreamOptionsGUI, and PlotProbeGUI.
 5. [Running processing stream](./Running-Processing-Stream)  
 6. [Viewing processed data](./Viewing-Processed-Data)  
 7. [Viewing HRF standard error](./Viewing-HRF-Standard-Error)  
-8. [Displaying P-values](./Displaying-P-values)
-9. [Copying plots to figure](./Copying-Plots-to-Figure)  
-10. [Exporting HRF data](./Exporting-HRF-data)
-11. [Changing Group](./Changing-Group)
-12. [Resetting Dataset](./Reset-Dataset)
+8. [Copying plots to figure](./Copying-Plots-to-Figure)  
+9. [Exporting HRF data](./Exporting-HRF-data)
+10. [Changing Group](./Changing-Group)
+11. [Resetting Dataset](./Reset-Dataset)
 
 
 ## StimEditGUI
