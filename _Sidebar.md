@@ -1,4 +1,4 @@
-* [Overview](./)  
+* [Download and Installation](./)  
 * [Getting Started with Homer3](./Download-and-Installation)  
 * [Homer3 Graphical User Interfaces](./Homer3-User-Interfaces)
 * [Input and Output Definitions](./Input-and-Output-Names-and-Formats)
