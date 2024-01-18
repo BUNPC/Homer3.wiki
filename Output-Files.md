@@ -1,4 +1,4 @@
-After processing fNIRS datasets with Homer3, a "derivatives" folder will be generated automatically. The subfolder "homer" under the "derivatives" folder contains a groupResults.mat file and a .mat file for each group, subject, session and run. The subject, session and run files are under the dedicated subject folders. Subject level analysis is the average of runs for that subject.  
+After processing fNIRS datasets with Homer3, a "derivatives" folder will be generated automatically. The subfolder "homer" under the "derivatives" folder contains a groupResults.mat file and a .mat file for each subject, session and run. The subject, session and run files are under the dedicated subject folders. Subject level analysis is the average of runs for that subject.  
 
 ![Capture2](https://github.com/BUNPC/Homer3/assets/49535526/396368d3-ae85-4906-8848-5c3b3bceed2f)
 
