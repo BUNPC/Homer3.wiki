@@ -10,4 +10,5 @@
 * [Exporting Processed Data](./Exporting-HRF-data)
 * [Working with Datasets using DataTree Library](./Working-With-Datasets-using-DataTree-Library)
 * [Working with SNIRF files standalone](./Standalone-SNIRF-loading-and-saving)
+* [Inputs and Outputs](./Input-and-Output-Names-and-Formats)
 * [Custom User Functions](./User-Function-Definitions-and-the-Processing-Stream)
