@@ -1,7 +1,7 @@
 * [Overview](./)  
 * [Getting Started with Homer3](./Download-and-Installation)  
 * [Homer3 Graphical User Interfaces](./Homer3-User-Interfaces)
-* [Function Inputs and Outputs](./Input-and-Output-Names-and-Formats)
+* [Input and Output Definitions](./Input-and-Output-Names-and-Formats)
 * [Configuring Processing Function Parameters]()
 * [Processing Data](./Processing-Streams)
 * [Viewing Processed Data](./Viewing-HRF-in-Probe-Space)
