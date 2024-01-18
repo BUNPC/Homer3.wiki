@@ -1,6 +1,6 @@
 After processing fNIRS datasets with Homer3, a "derivatives" folder will be generated automatically. The subfolder "homer" under the "derivatives" folder contains a groupResults.mat file and a .mat file for each group, subject, session and run. The subject, session and run files are under the dedicated subject folders. Subject level analysis is the average of runs for that subject.  
 
-![FolderStructure](https://github.com/BUNPC/Homer3/assets/49535526/586a991a-c00f-467e-a0e0-78f67031bf18)
+![Capture2](https://github.com/BUNPC/Homer3/assets/49535526/396368d3-ae85-4906-8848-5c3b3bceed2f)
 
 ## Accessing data in groupResults.mat file
 If you wish to work with groupResults.mat file standalone (outside of Homer3), an easy way to load the data is to use the Load() method belonging to all the data tree classes. NOTE that you only need to use this method to access data when the storage scheme in groupResults.mat is distributed - this is the default in Homer3 as set in the AppConfig.cfg file.  
