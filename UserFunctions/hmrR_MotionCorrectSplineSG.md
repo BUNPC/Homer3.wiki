@@ -5,7 +5,8 @@ SplineSG_Motion_Correction
 data_d = hmrR_MotionCorrectSplineSG(data_d, mlActAuto, p, FrameSize_sec, turnon)  
 
 **Description** :  
-Perform a cubic spline correction of the motion artifacts identified in tIncCh. The algorithm follows the procedure describe by Scholkmann et al., Physiol. Meas. 31, 649-662 (2010). Set p = -1 to skip this function.  
+The function first identifies the baseline shifts and spikes in the signal. The baseline shifts are corrected using a spline interpolation method. The remaining spikes are corrected by Savitzky-Golay filtering, which is a digital smoothing filter that substitutes each value of the signal series with a new value obtained by applying a cubic fitting to a subset of adjacent data points. The length of the subset is defined by the parameter FrameSize_sec. The method is described in the following paper. 
+Citation: Jahani et al., Neurophotonics, 2018; doi: 10.1117/1.NPh.5.1.015003. 
 
 **Inputs** :
 * data_d: SNIRF object containing time course data.
