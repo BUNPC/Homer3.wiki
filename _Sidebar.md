@@ -4,7 +4,7 @@
 * [Input and Output Definitions](./Input-and-Output-Names-and-Formats)
 * [Configuring Processing Function Parameters]()
 * [Processing Data](./Processing-Streams)
-* [Viewing Processed Data](./Viewing-HRF-in-Probe-Space)
+* [Viewing Processed Data via GUI](./Viewing-HRF-in-Probe-Space)
 * [Exporting Processed Data into a Text File](./Exporting-HRF-data)
 * [Exporting Processed Data into MATLAB WorkSpace](./Output-Files)
 * [Working with Datasets using DataTree Library](./Working-With-Datasets-using-DataTree-Library)
